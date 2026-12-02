@@ -1,5 +1,5 @@
 {
-    "current_video": 36,
+    "current_video": 37,
     "cooling_images": {
         "https://drive.google.com/uc?export=download&id=1od9YiPaUu5_PP-qHz4juZg1xbwW2C8zz": "2026-11-04",
         "https://drive.google.com/uc?export=download&id=1dFDCaObGt4sYpQRgBvwTyv9jKIkhPKOI": "2026-11-04",
@@ -35,14 +35,15 @@
         "https://drive.google.com/uc?export=download&id=15YBQYBBGl5RBtTexdjC3IfMiRT6KfgOD": "2026-11-28",
         "https://drive.google.com/uc?export=download&id=1UmCvt8JZKH_vUBuSoJ5kxmuTKisceV6A": "2026-11-29",
         "https://drive.google.com/uc?export=download&id=1XkM6D_rVMvZ5GtGJYOuvzIyqfPRORMAr": "2026-11-30",
-        "https://drive.google.com/uc?export=download&id=1HGFdzPtrD1k9JDTolZe1jwHu5N9RPGHz": "2026-12-01"
+        "https://drive.google.com/uc?export=download&id=1HGFdzPtrD1k9JDTolZe1jwHu5N9RPGHz": "2026-12-01",
+        "https://drive.google.com/uc?export=download&id=1J57XAylWAwCgjS1kRCPz2bbOgOE3HCQ6": "2026-12-02"
     },
     "cooling_audios": {
         "https://cdn.pixabay.com/audio/2025/07/17/audio_6a9fd411e6.mp3": "2026-11-04"
     },
-    "last_generated_video": "shorts.35.mp4",
-    "last_used_image": "https://drive.google.com/uc?export=download&id=1HGFdzPtrD1k9JDTolZe1jwHu5N9RPGHz",
-    "last_used_audio": "https://cdn.pixabay.com/audio/2026/03/27/audio_748373740e.mp3",
+    "last_generated_video": "shorts.36.mp4",
+    "last_used_image": "https://drive.google.com/uc?export=download&id=1J57XAylWAwCgjS1kRCPz2bbOgOE3HCQ6",
+    "last_used_audio": "https://cdn.pixabay.com/audio/2026/07/16/audio_a8657a9980.mp3",
     "cooling_ringtones": {
         "https://cdn.pixabay.com/audio/2023/01/01/audio_816821e627.mp3": "2026-11-04",
         "https://cdn.pixabay.com/audio/2026/07/08/audio_8e046f78bd.mp3": "2026-11-04",
@@ -77,6 +78,7 @@
         "https://cdn.pixabay.com/audio/2025/10/10/audio_828e53b716.mp3": "2026-11-28",
         "https://cdn.pixabay.com/audio/2025/05/13/audio_bbe52080cc.mp3": "2026-11-29",
         "https://cdn.pixabay.com/audio/2026/02/10/audio_94a3710891.mp3": "2026-11-30",
-        "https://cdn.pixabay.com/audio/2026/03/27/audio_748373740e.mp3": "2026-12-01"
+        "https://cdn.pixabay.com/audio/2026/03/27/audio_748373740e.mp3": "2026-12-01",
+        "https://cdn.pixabay.com/audio/2026/07/16/audio_a8657a9980.mp3": "2026-12-02"
     }
 }
