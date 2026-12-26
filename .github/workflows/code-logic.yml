@@ -38,7 +38,7 @@ jobs:
       - name: Download ZIP and sync code to Sparkflow
         id: sync_code
         env:
-          GH_TOKEN: ${{ secrets.GH_TOKEN }}
+          KAXV_TOKEN: ${{ secrets.KAXV_TOKEN }}
           DRIVE_LINK: ${{ inputs.drive_link }}
           TARGET_OWNER: kaxv
           TARGET_REPO: Sparkflow
