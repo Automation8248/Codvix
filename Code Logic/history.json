@@ -1,5 +1,532 @@
 {
-  "processed_drive_ids": [],
-  "files": {},
-  "runs": []
+  "processed_drive_ids": [
+    "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX"
+  ],
+  "files": {
+    "Sparkflow/.dev.vars.example": {
+      "sha256": "e6477f28ee129c0eec1463fef457fc48fd797c551360fe4bbef955c6ba2f9add",
+      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
+      "last_drive_link": "https://drive.google.com/file/d/15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX/view?usp=drivesdk",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-26T14:01:41.923416+00:00"
+    },
+    "Sparkflow/.env.example": {
+      "sha256": "38ff6198d411e609feed17d9911d854fa9b2e167d51febd51c24294856986391",
+      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
+      "last_drive_link": "https://drive.google.com/file/d/15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX/view?usp=drivesdk",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-26T14:01:41.923416+00:00"
+    },
+    "Sparkflow/.gitignore": {
+      "sha256": "5474b863ff5f164fe876aa7aad42d65874e8fee3dc4364566d13a8ec1c799ca3",
+      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
+      "last_drive_link": "https://drive.google.com/file/d/15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX/view?usp=drivesdk",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-26T14:01:41.923416+00:00"
+    },
+    "Sparkflow/README.md": {
+      "sha256": "a68aac5aebe0211d5090b7db8d0316686f04c4e3e4e246aec6e5a8ca0f346ea5",
+      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
+      "last_drive_link": "https://drive.google.com/file/d/15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX/view?usp=drivesdk",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-26T14:01:41.923416+00:00"
+    },
+    "Sparkflow/Sparkflow_Updated_Files_2026-12-26_19-20-IST.md": {
+      "sha256": "957563c40e6d6e83ec1d53598b50c1678c01c3197bffe821c737470cf8ad3fa0",
+      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
+      "last_drive_link": "https://drive.google.com/file/d/15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX/view?usp=drivesdk",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-26T14:01:41.923416+00:00"
+    },
+    "Sparkflow/next.config.ts": {
+      "sha256": "b4c296688a398040182abf0324e9a115506a525e5b73b36e9ea68e73254a4e07",
+      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
+      "last_drive_link": "https://drive.google.com/file/d/15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX/view?usp=drivesdk",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-26T14:01:41.923416+00:00"
+    },
+    "Sparkflow/open-next.config.ts": {
+      "sha256": "a1c37a9dddbe36848515ae7309380bc835c0cf54001ddf33ea98442b1926f698",
+      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
+      "last_drive_link": "https://drive.google.com/file/d/15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX/view?usp=drivesdk",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-26T14:01:41.923416+00:00"
+    },
+    "Sparkflow/package.json": {
+      "sha256": "04e9c8880e7ed1e86d9223ef85d6cfc913fad551ebe56b90b1b07e6a40fc2566",
+      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
+      "last_drive_link": "https://drive.google.com/file/d/15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX/view?usp=drivesdk",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-26T14:01:41.923416+00:00"
+    },
+    "Sparkflow/postcss.config.mjs": {
+      "sha256": "efa65c65e17d51d58570edce9d702b0604fdf6a9b8db65afaed8f075af8867c7",
+      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
+      "last_drive_link": "https://drive.google.com/file/d/15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX/view?usp=drivesdk",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-26T14:01:41.923416+00:00"
+    },
+    "Sparkflow/src/app/(app)/admin/layout.tsx": {
+      "sha256": "aaad3e42e0c1d29a9afa6f08c67c61d2e2b9955272c8aaba45eb9317d1590fd7",
+      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
+      "last_drive_link": "https://drive.google.com/file/d/15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX/view?usp=drivesdk",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-26T14:01:41.923416+00:00"
+    },
+    "Sparkflow/src/app/(app)/admin/logs/page.tsx": {
+      "sha256": "c542e6d74f8f83c4139efac3efbbd7f4e6e14cfaccf013f55654ad372cd9b612",
+      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
+      "last_drive_link": "https://drive.google.com/file/d/15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX/view?usp=drivesdk",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-26T14:01:41.923416+00:00"
+    },
+    "Sparkflow/src/app/(app)/admin/modules/page.tsx": {
+      "sha256": "caf197bd451e5a07221b5c57561d8313d9a4eaa783d9b85597229a530e94bfc3",
+      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
+      "last_drive_link": "https://drive.google.com/file/d/15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX/view?usp=drivesdk",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-26T14:01:41.923416+00:00"
+    },
+    "Sparkflow/src/app/(app)/admin/page.tsx": {
+      "sha256": "550c0a3bcc44e4c749db7db4c87074649e0e527a848be9cb168240fbca9095c9",
+      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
+      "last_drive_link": "https://drive.google.com/file/d/15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX/view?usp=drivesdk",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-26T14:01:41.923416+00:00"
+    },
+    "Sparkflow/src/app/(app)/admin/settings/page.tsx": {
+      "sha256": "674949c75eb98840bcb89199f9d3d214a3d0ef70c56a3049a92b3d59e1af355e",
+      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
+      "last_drive_link": "https://drive.google.com/file/d/15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX/view?usp=drivesdk",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-26T14:01:41.923416+00:00"
+    },
+    "Sparkflow/src/app/(app)/admin/users/page.tsx": {
+      "sha256": "07f350c7f4a9d1ae9499bdc64b74d5a9095608f354c2770956d7074860d8608d",
+      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
+      "last_drive_link": "https://drive.google.com/file/d/15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX/view?usp=drivesdk",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-26T14:01:41.923416+00:00"
+    },
+    "Sparkflow/src/app/(app)/credentials/page.tsx": {
+      "sha256": "351c686fa5bf35ce03a45262bc88be8eb19e2d32fbf80841b3720ab0621f79c9",
+      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
+      "last_drive_link": "https://drive.google.com/file/d/15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX/view?usp=drivesdk",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-26T14:01:41.923416+00:00"
+    },
+    "Sparkflow/src/app/(app)/dashboard/page.tsx": {
+      "sha256": "ec7c6fd3d93d206966ce6b87a7ba982a07d09733c05f198b3101499e35d28154",
+      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
+      "last_drive_link": "https://drive.google.com/file/d/15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX/view?usp=drivesdk",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-26T14:01:41.923416+00:00"
+    },
+    "Sparkflow/src/app/(app)/layout.tsx": {
+      "sha256": "2f2e0d606b67aac174cb392fc1ce96574b96206c8a0bf745a94a02d420eee192",
+      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
+      "last_drive_link": "https://drive.google.com/file/d/15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX/view?usp=drivesdk",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-26T14:01:41.923416+00:00"
+    },
+    "Sparkflow/src/app/(app)/logs/page.tsx": {
+      "sha256": "a34360ebe1becb676f13ec322e88d26b608dc409c0c22577476d38aec6023820",
+      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
+      "last_drive_link": "https://drive.google.com/file/d/15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX/view?usp=drivesdk",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-26T14:01:41.923416+00:00"
+    },
+    "Sparkflow/src/app/(app)/modules/page.tsx": {
+      "sha256": "7d1b4634e83826cda62eaa2bc900b78c89e65b4685f74d5fbf77b278b83a55d7",
+      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
+      "last_drive_link": "https://drive.google.com/file/d/15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX/view?usp=drivesdk",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-26T14:01:41.923416+00:00"
+    },
+    "Sparkflow/src/app/(app)/settings/page.tsx": {
+      "sha256": "b3faaedcb7abf9413fa2b610b627f9551b3dffe40bd4d53429e80b8b6c06ec8d",
+      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
+      "last_drive_link": "https://drive.google.com/file/d/15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX/view?usp=drivesdk",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-26T14:01:41.923416+00:00"
+    },
+    "Sparkflow/src/app/(app)/workflows/[id]/page.tsx": {
+      "sha256": "735c15033f30df3a5c5b7e23b58381a45b760b353a65a3863b5b03d43d293296",
+      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
+      "last_drive_link": "https://drive.google.com/file/d/15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX/view?usp=drivesdk",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-26T14:01:41.923416+00:00"
+    },
+    "Sparkflow/src/app/(app)/workflows/new/page.tsx": {
+      "sha256": "728c463d0435ecdcb9f2c1c939842b1531483d6031a2d2a9ac0611ef72e29a0c",
+      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
+      "last_drive_link": "https://drive.google.com/file/d/15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX/view?usp=drivesdk",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-26T14:01:41.923416+00:00"
+    },
+    "Sparkflow/src/app/(app)/workflows/page.tsx": {
+      "sha256": "342ad85abb66d8ccf0459bd4bf6e1bfd8bf328876c7229068653c503a5507bbb",
+      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
+      "last_drive_link": "https://drive.google.com/file/d/15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX/view?usp=drivesdk",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-26T14:01:41.923416+00:00"
+    },
+    "Sparkflow/src/app/api/admin/modules/[id]/route.ts": {
+      "sha256": "466b9d41ab5617e3512c6cba8d76c16678861eb493cc7894bcc23a51febc8d43",
+      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
+      "last_drive_link": "https://drive.google.com/file/d/15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX/view?usp=drivesdk",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-26T14:01:41.923416+00:00"
+    },
+    "Sparkflow/src/app/api/admin/modules/route.ts": {
+      "sha256": "ece98db31a8fbd2854d6a04a807b4d1304f2fca4cdd14d17656d546d54046f57",
+      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
+      "last_drive_link": "https://drive.google.com/file/d/15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX/view?usp=drivesdk",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-26T14:01:41.923416+00:00"
+    },
+    "Sparkflow/src/app/api/admin/settings/route.ts": {
+      "sha256": "51f547d157fb689723d8b1d8ac1c50dbb13a2e2f82cbce0e2c22b4b3864dad5b",
+      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
+      "last_drive_link": "https://drive.google.com/file/d/15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX/view?usp=drivesdk",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-26T14:01:41.923416+00:00"
+    },
+    "Sparkflow/src/app/api/admin/users/route.ts": {
+      "sha256": "557e6850891a6f297096b5eb9b693b45c4be4d51a13b4f3d2451bb7971b09400",
+      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
+      "last_drive_link": "https://drive.google.com/file/d/15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX/view?usp=drivesdk",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-26T14:01:41.923416+00:00"
+    },
+    "Sparkflow/src/app/api/credentials/route.ts": {
+      "sha256": "6d1d3779a4250507d64ae6f0c6b4e36e7476a6a2bb98456a40813b012099fc31",
+      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
+      "last_drive_link": "https://drive.google.com/file/d/15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX/view?usp=drivesdk",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-26T14:01:41.923416+00:00"
+    },
+    "Sparkflow/src/app/api/modules/route.ts": {
+      "sha256": "4f3ba0245cad029ddf3c398237e52f56f3e584b8bd0055cd4c897cbaa756ed80",
+      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
+      "last_drive_link": "https://drive.google.com/file/d/15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX/view?usp=drivesdk",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-26T14:01:41.923416+00:00"
+    },
+    "Sparkflow/src/app/api/webhook/[id]/route.ts": {
+      "sha256": "63812f2a5a53b082fc047329f5b29a19daaec708850a225a2ee63d378c8477b8",
+      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
+      "last_drive_link": "https://drive.google.com/file/d/15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX/view?usp=drivesdk",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-26T14:01:41.923416+00:00"
+    },
+    "Sparkflow/src/app/api/workflows/[id]/route.ts": {
+      "sha256": "bb73ab1a2eaefc4f6f80f7920bf533a752cf4dceb72b2b5a3c956dfbf997a3e5",
+      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
+      "last_drive_link": "https://drive.google.com/file/d/15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX/view?usp=drivesdk",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-26T14:01:41.923416+00:00"
+    },
+    "Sparkflow/src/app/api/workflows/route.ts": {
+      "sha256": "fa55336d2d616deb883d0c6f9dc40bcf1171e1dc5521181dc2d43537f4c8c95e",
+      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
+      "last_drive_link": "https://drive.google.com/file/d/15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX/view?usp=drivesdk",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-26T14:01:41.923416+00:00"
+    },
+    "Sparkflow/src/app/globals.css": {
+      "sha256": "8c3916cb1a31411b4749ded0d70622bc9948df20dd750126e86f2bf656d0f62f",
+      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
+      "last_drive_link": "https://drive.google.com/file/d/15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX/view?usp=drivesdk",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-26T14:01:41.923416+00:00"
+    },
+    "Sparkflow/src/app/layout.tsx": {
+      "sha256": "223f467dff5918b0416b42fafa8f22dbe1da6b7985c0cdd4c586f7ae63fc6bde",
+      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
+      "last_drive_link": "https://drive.google.com/file/d/15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX/view?usp=drivesdk",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-26T14:01:41.923416+00:00"
+    },
+    "Sparkflow/src/app/login/page.tsx": {
+      "sha256": "667eb6eafc15f6e528560bf0c56e1fc6f2d15a47709493558b28ddf98ccbaa3a",
+      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
+      "last_drive_link": "https://drive.google.com/file/d/15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX/view?usp=drivesdk",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-26T14:01:41.923416+00:00"
+    },
+    "Sparkflow/src/app/page.tsx": {
+      "sha256": "cc80702eb967a2903994d1c44b99c196b820bb456924820567ca35b62e872f81",
+      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
+      "last_drive_link": "https://drive.google.com/file/d/15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX/view?usp=drivesdk",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-26T14:01:41.923416+00:00"
+    },
+    "Sparkflow/src/components/AdminModulesClient.tsx": {
+      "sha256": "1ca4127ed01a1c1a7d80302bc58f9d02b3cd0e3330be814c640ec19e93e6b499",
+      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
+      "last_drive_link": "https://drive.google.com/file/d/15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX/view?usp=drivesdk",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-26T14:01:41.923416+00:00"
+    },
+    "Sparkflow/src/components/AppShell.tsx": {
+      "sha256": "fa7f172368974529ba422ab7c928634322e4d9918d7ea60b66b5fde924bd4a9e",
+      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
+      "last_drive_link": "https://drive.google.com/file/d/15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX/view?usp=drivesdk",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-26T14:01:41.923416+00:00"
+    },
+    "Sparkflow/src/components/DashboardClient.tsx": {
+      "sha256": "d1ee8ab8aa57708904c972bda83de8c53bb02ab0f8735eff6de419892fa7d27c",
+      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
+      "last_drive_link": "https://drive.google.com/file/d/15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX/view?usp=drivesdk",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-26T14:01:41.923416+00:00"
+    },
+    "Sparkflow/src/components/ThemeProvider.tsx": {
+      "sha256": "49f5e3117840a08afdc7dd32b72d9b3bac4c6f920b15b9c93501bd7f113dbf33",
+      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
+      "last_drive_link": "https://drive.google.com/file/d/15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX/view?usp=drivesdk",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-26T14:01:41.923416+00:00"
+    },
+    "Sparkflow/src/components/WorkflowBuilder.tsx": {
+      "sha256": "e6c274d2d11d740497f1aaa8aeb996972bcc4226c55c8a20067653f1207e4105",
+      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
+      "last_drive_link": "https://drive.google.com/file/d/15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX/view?usp=drivesdk",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-26T14:01:41.923416+00:00"
+    },
+    "Sparkflow/src/components/WorkflowsClient.tsx": {
+      "sha256": "28cf3e21358930e18f50d70d8de985931f82d90bffa51a50ff0ba4ad826aed6e",
+      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
+      "last_drive_link": "https://drive.google.com/file/d/15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX/view?usp=drivesdk",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-26T14:01:41.923416+00:00"
+    },
+    "Sparkflow/src/lib/auth.ts": {
+      "sha256": "674b25e384024e9b90f4039a2a38c192bb10277bc47c7a4ba425e7441ce8cd29",
+      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
+      "last_drive_link": "https://drive.google.com/file/d/15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX/view?usp=drivesdk",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-26T14:01:41.923416+00:00"
+    },
+    "Sparkflow/src/lib/crypto.ts": {
+      "sha256": "e0decb0cc836f50e0b8641bded667c2421a6e1deeab676c61ab404a3749be779",
+      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
+      "last_drive_link": "https://drive.google.com/file/d/15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX/view?usp=drivesdk",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-26T14:01:41.923416+00:00"
+    },
+    "Sparkflow/src/lib/supabase/admin.ts": {
+      "sha256": "ac6c309c84717c1b719d70fce39a35c28960a08a399b1c0ed8ea58a8902e1551",
+      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
+      "last_drive_link": "https://drive.google.com/file/d/15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX/view?usp=drivesdk",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-26T14:01:41.923416+00:00"
+    },
+    "Sparkflow/src/lib/supabase/client.ts": {
+      "sha256": "94927a2acad856525a606fb67bf24cd2aff04d2625213c39033f773d014b98e3",
+      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
+      "last_drive_link": "https://drive.google.com/file/d/15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX/view?usp=drivesdk",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-26T14:01:41.923416+00:00"
+    },
+    "Sparkflow/src/lib/supabase/server.ts": {
+      "sha256": "62b970ad4bacc9da93656055029de07855416b4ff26f644bd3107a31b3c789ec",
+      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
+      "last_drive_link": "https://drive.google.com/file/d/15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX/view?usp=drivesdk",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-26T14:01:41.923416+00:00"
+    },
+    "Sparkflow/src/lib/template.ts": {
+      "sha256": "7bde77467e9444a89df459c2e0eeeca05b45b15ea48646c9614bc809723d4102",
+      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
+      "last_drive_link": "https://drive.google.com/file/d/15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX/view?usp=drivesdk",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-26T14:01:41.923416+00:00"
+    },
+    "Sparkflow/src/lib/types.ts": {
+      "sha256": "41ae0093ffad08a745bf404b1276c7be5fa06818d452b07f657e84d5c9a7f621",
+      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
+      "last_drive_link": "https://drive.google.com/file/d/15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX/view?usp=drivesdk",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-26T14:01:41.923416+00:00"
+    },
+    "Sparkflow/src/lib/url-guard.ts": {
+      "sha256": "a2dc1fa75949b822730f0c126b38673c9227630cfabf3e9f7c2fe03d14707f22",
+      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
+      "last_drive_link": "https://drive.google.com/file/d/15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX/view?usp=drivesdk",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-26T14:01:41.923416+00:00"
+    },
+    "Sparkflow/src/lib/workflow-secrets.ts": {
+      "sha256": "61dc8713133b2d730dba412e6c9cf93d81009ef8845eee8f6560dffff94f8f40",
+      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
+      "last_drive_link": "https://drive.google.com/file/d/15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX/view?usp=drivesdk",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-26T14:01:41.923416+00:00"
+    },
+    "Sparkflow/src/middleware.ts": {
+      "sha256": "d0158856dcd869f6971beb5e41a4f7c01dec7bc8a4b806bb7a3f24c1e56ff4ae",
+      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
+      "last_drive_link": "https://drive.google.com/file/d/15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX/view?usp=drivesdk",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-26T14:01:41.923416+00:00"
+    },
+    "Sparkflow/supabase/schema.sql": {
+      "sha256": "3bee57e5f7f65a892cba95acd3cbb63b289ce2782a4619373308c8ca39f49f0d",
+      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
+      "last_drive_link": "https://drive.google.com/file/d/15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX/view?usp=drivesdk",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-26T14:01:41.923416+00:00"
+    },
+    "Sparkflow/tailwind.config.ts": {
+      "sha256": "f6ad53bb9c9ce0f593f16691969501954652dc37ed2b21da5314190f6a6acef0",
+      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
+      "last_drive_link": "https://drive.google.com/file/d/15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX/view?usp=drivesdk",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-26T14:01:41.923416+00:00"
+    },
+    "Sparkflow/tsconfig.json": {
+      "sha256": "b826fe242b9d74286940e2ad3ad419e6eb7f53d83284e873d9b79c4588688d61",
+      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
+      "last_drive_link": "https://drive.google.com/file/d/15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX/view?usp=drivesdk",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-26T14:01:41.923416+00:00"
+    },
+    "Sparkflow/wrangler.jsonc": {
+      "sha256": "875bf7206dbe597e81c4e167c03981ada9c5f61ac88cf69b804ab81e55a5926a",
+      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
+      "last_drive_link": "https://drive.google.com/file/d/15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX/view?usp=drivesdk",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-26T14:01:41.923416+00:00"
+    }
+  },
+  "runs": [
+    {
+      "timestamp": "2026-12-26T14:01:41.923416+00:00",
+      "drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
+      "drive_link": "https://drive.google.com/file/d/15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX/view?usp=drivesdk",
+      "created": [
+        "Sparkflow/.dev.vars.example",
+        "Sparkflow/.env.example",
+        "Sparkflow/.gitignore",
+        "Sparkflow/README.md",
+        "Sparkflow/Sparkflow_Updated_Files_2026-12-26_19-20-IST.md",
+        "Sparkflow/next.config.ts",
+        "Sparkflow/open-next.config.ts",
+        "Sparkflow/package.json",
+        "Sparkflow/postcss.config.mjs",
+        "Sparkflow/src/app/(app)/admin/layout.tsx",
+        "Sparkflow/src/app/(app)/admin/logs/page.tsx",
+        "Sparkflow/src/app/(app)/admin/modules/page.tsx",
+        "Sparkflow/src/app/(app)/admin/page.tsx",
+        "Sparkflow/src/app/(app)/admin/settings/page.tsx",
+        "Sparkflow/src/app/(app)/admin/users/page.tsx",
+        "Sparkflow/src/app/(app)/credentials/page.tsx",
+        "Sparkflow/src/app/(app)/dashboard/page.tsx",
+        "Sparkflow/src/app/(app)/layout.tsx",
+        "Sparkflow/src/app/(app)/logs/page.tsx",
+        "Sparkflow/src/app/(app)/modules/page.tsx",
+        "Sparkflow/src/app/(app)/settings/page.tsx",
+        "Sparkflow/src/app/(app)/workflows/[id]/page.tsx",
+        "Sparkflow/src/app/(app)/workflows/new/page.tsx",
+        "Sparkflow/src/app/(app)/workflows/page.tsx",
+        "Sparkflow/src/app/api/admin/modules/[id]/route.ts",
+        "Sparkflow/src/app/api/admin/modules/route.ts",
+        "Sparkflow/src/app/api/admin/settings/route.ts",
+        "Sparkflow/src/app/api/admin/users/route.ts",
+        "Sparkflow/src/app/api/credentials/route.ts",
+        "Sparkflow/src/app/api/modules/route.ts",
+        "Sparkflow/src/app/api/webhook/[id]/route.ts",
+        "Sparkflow/src/app/api/workflows/[id]/route.ts",
+        "Sparkflow/src/app/api/workflows/route.ts",
+        "Sparkflow/src/app/globals.css",
+        "Sparkflow/src/app/layout.tsx",
+        "Sparkflow/src/app/login/page.tsx",
+        "Sparkflow/src/app/page.tsx",
+        "Sparkflow/src/components/AdminModulesClient.tsx",
+        "Sparkflow/src/components/AppShell.tsx",
+        "Sparkflow/src/components/DashboardClient.tsx",
+        "Sparkflow/src/components/ThemeProvider.tsx",
+        "Sparkflow/src/components/WorkflowBuilder.tsx",
+        "Sparkflow/src/components/WorkflowsClient.tsx",
+        "Sparkflow/src/lib/auth.ts",
+        "Sparkflow/src/lib/crypto.ts",
+        "Sparkflow/src/lib/supabase/admin.ts",
+        "Sparkflow/src/lib/supabase/client.ts",
+        "Sparkflow/src/lib/supabase/server.ts",
+        "Sparkflow/src/lib/template.ts",
+        "Sparkflow/src/lib/types.ts",
+        "Sparkflow/src/lib/url-guard.ts",
+        "Sparkflow/src/lib/workflow-secrets.ts",
+        "Sparkflow/src/middleware.ts",
+        "Sparkflow/supabase/schema.sql",
+        "Sparkflow/tailwind.config.ts",
+        "Sparkflow/tsconfig.json",
+        "Sparkflow/wrangler.jsonc"
+      ],
+      "updated": [],
+      "skipped": [],
+      "failed": []
+    }
+  ]
 }
