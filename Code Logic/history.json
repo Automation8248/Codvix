@@ -1,37 +1,39 @@
 {
-  "processed_drive_ids": [],
+  "processed_drive_ids": [
+    "1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ"
+  ],
   "files": {
     ".dev.vars.example": {
-      "sha256": "e6477f28ee129c0eec1463fef457fc48fd797c551360fe4bbef955c6ba2f9add",
-      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
-      "last_drive_link": "https://drive.google.com/uc?id=15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
-      "action": "created",
-      "updates_count": 0,
-      "updated_at": "2026-12-26T14:14:25.195820+00:00"
+      "sha256": "c625a2891fcf1950edd1ff473b5660d58ec5671a1a989fc58df053d8edaf304e",
+      "last_drive_id": "1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ",
+      "last_drive_link": "https://drive.google.com/file/d/1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 1,
+      "updated_at": "2026-12-27T06:05:08.579224+00:00"
     },
     ".env.example": {
-      "sha256": "38ff6198d411e609feed17d9911d854fa9b2e167d51febd51c24294856986391",
-      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
-      "last_drive_link": "https://drive.google.com/uc?id=15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
-      "action": "created",
-      "updates_count": 0,
-      "updated_at": "2026-12-26T14:14:25.195820+00:00"
+      "sha256": "e4f11faaf35795fdb52cb60d066531b4c8884a05b8c193cc37a62af93c9ae0e8",
+      "last_drive_id": "1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ",
+      "last_drive_link": "https://drive.google.com/file/d/1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 1,
+      "updated_at": "2026-12-27T06:05:08.579224+00:00"
     },
     ".gitignore": {
-      "sha256": "5474b863ff5f164fe876aa7aad42d65874e8fee3dc4364566d13a8ec1c799ca3",
-      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
-      "last_drive_link": "https://drive.google.com/uc?id=15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
-      "action": "created",
-      "updates_count": 0,
-      "updated_at": "2026-12-26T14:14:25.195820+00:00"
+      "sha256": "b3d8e38e3347e531f7dbd5bcf8447f9872974e8eaacf9c13a0772c62107c9c78",
+      "last_drive_id": "1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ",
+      "last_drive_link": "https://drive.google.com/file/d/1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 1,
+      "updated_at": "2026-12-27T06:05:08.579224+00:00"
     },
     "README.md": {
-      "sha256": "a68aac5aebe0211d5090b7db8d0316686f04c4e3e4e246aec6e5a8ca0f346ea5",
-      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
-      "last_drive_link": "https://drive.google.com/uc?id=15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
-      "action": "created",
-      "updates_count": 0,
-      "updated_at": "2026-12-26T14:14:25.195820+00:00"
+      "sha256": "4aa6b69fd61821c1033ba76395aa4320996793f3bbd80b422a86b4c2957607ea",
+      "last_drive_id": "1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ",
+      "last_drive_link": "https://drive.google.com/file/d/1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 1,
+      "updated_at": "2026-12-27T06:05:08.579224+00:00"
     },
     "Sparkflow_Updated_Files_2026-12-26_19-20-IST.md": {
       "sha256": "957563c40e6d6e83ec1d53598b50c1678c01c3197bffe821c737470cf8ad3fa0",
@@ -58,12 +60,12 @@
       "updated_at": "2026-12-26T14:14:25.195820+00:00"
     },
     "package.json": {
-      "sha256": "04e9c8880e7ed1e86d9223ef85d6cfc913fad551ebe56b90b1b07e6a40fc2566",
-      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
-      "last_drive_link": "https://drive.google.com/uc?id=15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
-      "action": "created",
-      "updates_count": 0,
-      "updated_at": "2026-12-26T14:14:25.195820+00:00"
+      "sha256": "80c13182aa900aedd59594487413d00801a579f285808351c870fc94d0356544",
+      "last_drive_id": "1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ",
+      "last_drive_link": "https://drive.google.com/file/d/1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 1,
+      "updated_at": "2026-12-27T06:05:08.579224+00:00"
     },
     "postcss.config.mjs": {
       "sha256": "efa65c65e17d51d58570edce9d702b0604fdf6a9b8db65afaed8f075af8867c7",
@@ -82,60 +84,60 @@
       "updated_at": "2026-12-26T14:14:25.195820+00:00"
     },
     "src/app/(app)/admin/logs/page.tsx": {
-      "sha256": "c542e6d74f8f83c4139efac3efbbd7f4e6e14cfaccf013f55654ad372cd9b612",
-      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
-      "last_drive_link": "https://drive.google.com/uc?id=15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
-      "action": "created",
-      "updates_count": 0,
-      "updated_at": "2026-12-26T14:14:25.195820+00:00"
+      "sha256": "2072a2c2c6fa5e8f10bea4df4e414b45a7e99b5ebc31a645d6eb7822aa0bbd99",
+      "last_drive_id": "1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ",
+      "last_drive_link": "https://drive.google.com/file/d/1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 1,
+      "updated_at": "2026-12-27T06:05:08.579224+00:00"
     },
     "src/app/(app)/admin/modules/page.tsx": {
-      "sha256": "caf197bd451e5a07221b5c57561d8313d9a4eaa783d9b85597229a530e94bfc3",
-      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
-      "last_drive_link": "https://drive.google.com/uc?id=15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
-      "action": "created",
-      "updates_count": 0,
-      "updated_at": "2026-12-26T14:14:25.195820+00:00"
+      "sha256": "ced754aefd8c9203ef485d3c448f7dadc5c8efc5853f68c11d0984b2a7815cbb",
+      "last_drive_id": "1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ",
+      "last_drive_link": "https://drive.google.com/file/d/1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 1,
+      "updated_at": "2026-12-27T06:05:08.579224+00:00"
     },
     "src/app/(app)/admin/page.tsx": {
-      "sha256": "550c0a3bcc44e4c749db7db4c87074649e0e527a848be9cb168240fbca9095c9",
-      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
-      "last_drive_link": "https://drive.google.com/uc?id=15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
-      "action": "created",
-      "updates_count": 0,
-      "updated_at": "2026-12-26T14:14:25.195820+00:00"
+      "sha256": "0ad0c740a8ad0b01c0fb9ee0e95d103eff91574f46c0c58c2fc0a920bd92b1b2",
+      "last_drive_id": "1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ",
+      "last_drive_link": "https://drive.google.com/file/d/1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 1,
+      "updated_at": "2026-12-27T06:05:08.579224+00:00"
     },
     "src/app/(app)/admin/settings/page.tsx": {
-      "sha256": "674949c75eb98840bcb89199f9d3d214a3d0ef70c56a3049a92b3d59e1af355e",
-      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
-      "last_drive_link": "https://drive.google.com/uc?id=15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
-      "action": "created",
-      "updates_count": 0,
-      "updated_at": "2026-12-26T14:14:25.195820+00:00"
+      "sha256": "a50a57bf068bdc75d01dc008483d180b4297061416a6d5b89d7005389dfdbaaa",
+      "last_drive_id": "1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ",
+      "last_drive_link": "https://drive.google.com/file/d/1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 1,
+      "updated_at": "2026-12-27T06:05:08.579224+00:00"
     },
     "src/app/(app)/admin/users/page.tsx": {
-      "sha256": "07f350c7f4a9d1ae9499bdc64b74d5a9095608f354c2770956d7074860d8608d",
-      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
-      "last_drive_link": "https://drive.google.com/uc?id=15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
-      "action": "created",
-      "updates_count": 0,
-      "updated_at": "2026-12-26T14:14:25.195820+00:00"
+      "sha256": "410c3cb32093c21b5eb02ea56f76d9dea0eaef6d740b58440e165a5590fd2d25",
+      "last_drive_id": "1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ",
+      "last_drive_link": "https://drive.google.com/file/d/1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 1,
+      "updated_at": "2026-12-27T06:05:08.579224+00:00"
     },
     "src/app/(app)/credentials/page.tsx": {
-      "sha256": "351c686fa5bf35ce03a45262bc88be8eb19e2d32fbf80841b3720ab0621f79c9",
-      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
-      "last_drive_link": "https://drive.google.com/uc?id=15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
-      "action": "created",
-      "updates_count": 0,
-      "updated_at": "2026-12-26T14:14:25.195820+00:00"
+      "sha256": "6efce4888ffe350da4705ae8a41ec704fbce4b14ef3c22f73dcf751c4a829c7b",
+      "last_drive_id": "1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ",
+      "last_drive_link": "https://drive.google.com/file/d/1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 1,
+      "updated_at": "2026-12-27T06:05:08.579224+00:00"
     },
     "src/app/(app)/dashboard/page.tsx": {
-      "sha256": "ec7c6fd3d93d206966ce6b87a7ba982a07d09733c05f198b3101499e35d28154",
-      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
-      "last_drive_link": "https://drive.google.com/uc?id=15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
-      "action": "created",
-      "updates_count": 0,
-      "updated_at": "2026-12-26T14:14:25.195820+00:00"
+      "sha256": "8b7aee5d8edc19998b5c61dbe3165ef1386bbb25382418966f17c21ecc081797",
+      "last_drive_id": "1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ",
+      "last_drive_link": "https://drive.google.com/file/d/1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 1,
+      "updated_at": "2026-12-27T06:05:08.579224+00:00"
     },
     "src/app/(app)/layout.tsx": {
       "sha256": "2f2e0d606b67aac174cb392fc1ce96574b96206c8a0bf745a94a02d420eee192",
@@ -146,20 +148,20 @@
       "updated_at": "2026-12-26T14:14:25.195820+00:00"
     },
     "src/app/(app)/logs/page.tsx": {
-      "sha256": "a34360ebe1becb676f13ec322e88d26b608dc409c0c22577476d38aec6023820",
-      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
-      "last_drive_link": "https://drive.google.com/uc?id=15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
-      "action": "created",
-      "updates_count": 0,
-      "updated_at": "2026-12-26T14:14:25.195820+00:00"
+      "sha256": "e87583310fcb23ca74174a9451f0cbf70659b2f1601472d71e80cf137fb504bd",
+      "last_drive_id": "1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ",
+      "last_drive_link": "https://drive.google.com/file/d/1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 1,
+      "updated_at": "2026-12-27T06:05:08.579224+00:00"
     },
     "src/app/(app)/modules/page.tsx": {
-      "sha256": "7d1b4634e83826cda62eaa2bc900b78c89e65b4685f74d5fbf77b278b83a55d7",
-      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
-      "last_drive_link": "https://drive.google.com/uc?id=15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
-      "action": "created",
-      "updates_count": 0,
-      "updated_at": "2026-12-26T14:14:25.195820+00:00"
+      "sha256": "7e186035460b09cbc815365631dc62ad111c05a956bb2bd8fd8c64775af74445",
+      "last_drive_id": "1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ",
+      "last_drive_link": "https://drive.google.com/file/d/1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 1,
+      "updated_at": "2026-12-27T06:05:08.579224+00:00"
     },
     "src/app/(app)/settings/page.tsx": {
       "sha256": "b3faaedcb7abf9413fa2b610b627f9551b3dffe40bd4d53429e80b8b6c06ec8d",
@@ -170,20 +172,20 @@
       "updated_at": "2026-12-26T14:14:25.195820+00:00"
     },
     "src/app/(app)/workflows/[id]/page.tsx": {
-      "sha256": "735c15033f30df3a5c5b7e23b58381a45b760b353a65a3863b5b03d43d293296",
-      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
-      "last_drive_link": "https://drive.google.com/uc?id=15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
-      "action": "created",
-      "updates_count": 0,
-      "updated_at": "2026-12-26T14:14:25.195820+00:00"
+      "sha256": "250c81cd41e1bdbaf5de05cc570d435c74ecc2557688be1acdca87ea49a2e91a",
+      "last_drive_id": "1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ",
+      "last_drive_link": "https://drive.google.com/file/d/1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 1,
+      "updated_at": "2026-12-27T06:05:08.579224+00:00"
     },
     "src/app/(app)/workflows/new/page.tsx": {
-      "sha256": "728c463d0435ecdcb9f2c1c939842b1531483d6031a2d2a9ac0611ef72e29a0c",
-      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
-      "last_drive_link": "https://drive.google.com/uc?id=15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
-      "action": "created",
-      "updates_count": 0,
-      "updated_at": "2026-12-26T14:14:25.195820+00:00"
+      "sha256": "b1116d332dac77ac0d0760ae11686558b48243882de5d357e81f5b6a84845a85",
+      "last_drive_id": "1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ",
+      "last_drive_link": "https://drive.google.com/file/d/1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 1,
+      "updated_at": "2026-12-27T06:05:08.579224+00:00"
     },
     "src/app/(app)/workflows/page.tsx": {
       "sha256": "342ad85abb66d8ccf0459bd4bf6e1bfd8bf328876c7229068653c503a5507bbb",
@@ -194,76 +196,76 @@
       "updated_at": "2026-12-26T14:14:25.195820+00:00"
     },
     "src/app/api/admin/modules/[id]/route.ts": {
-      "sha256": "466b9d41ab5617e3512c6cba8d76c16678861eb493cc7894bcc23a51febc8d43",
-      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
-      "last_drive_link": "https://drive.google.com/uc?id=15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
-      "action": "created",
-      "updates_count": 0,
-      "updated_at": "2026-12-26T14:14:25.195820+00:00"
+      "sha256": "e65e63b89fdb70adc04edf5626240e7dc4d2948dc8897c36a76fe49a17cf5536",
+      "last_drive_id": "1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ",
+      "last_drive_link": "https://drive.google.com/file/d/1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 1,
+      "updated_at": "2026-12-27T06:05:08.579224+00:00"
     },
     "src/app/api/admin/modules/route.ts": {
-      "sha256": "ece98db31a8fbd2854d6a04a807b4d1304f2fca4cdd14d17656d546d54046f57",
-      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
-      "last_drive_link": "https://drive.google.com/uc?id=15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
-      "action": "created",
-      "updates_count": 0,
-      "updated_at": "2026-12-26T14:14:25.195820+00:00"
+      "sha256": "ac9edbd0a245188865ea2cbe02fd1c129269b22e853fcf11aba44ab5cfb704a8",
+      "last_drive_id": "1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ",
+      "last_drive_link": "https://drive.google.com/file/d/1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 1,
+      "updated_at": "2026-12-27T06:05:08.579224+00:00"
     },
     "src/app/api/admin/settings/route.ts": {
-      "sha256": "51f547d157fb689723d8b1d8ac1c50dbb13a2e2f82cbce0e2c22b4b3864dad5b",
-      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
-      "last_drive_link": "https://drive.google.com/uc?id=15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
-      "action": "created",
-      "updates_count": 0,
-      "updated_at": "2026-12-26T14:14:25.195820+00:00"
+      "sha256": "5fa9ceb3a2ebd7413a61ebb3590a4f79847f43d21b8fc302cad41775319bbeba",
+      "last_drive_id": "1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ",
+      "last_drive_link": "https://drive.google.com/file/d/1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 1,
+      "updated_at": "2026-12-27T06:05:08.579224+00:00"
     },
     "src/app/api/admin/users/route.ts": {
-      "sha256": "557e6850891a6f297096b5eb9b693b45c4be4d51a13b4f3d2451bb7971b09400",
-      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
-      "last_drive_link": "https://drive.google.com/uc?id=15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
-      "action": "created",
-      "updates_count": 0,
-      "updated_at": "2026-12-26T14:14:25.195820+00:00"
+      "sha256": "a2c5bc56c54abc22e73502e2ffbbf599ff0ca0ef6a458c034fdb236d72578dae",
+      "last_drive_id": "1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ",
+      "last_drive_link": "https://drive.google.com/file/d/1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 1,
+      "updated_at": "2026-12-27T06:05:08.579224+00:00"
     },
     "src/app/api/credentials/route.ts": {
-      "sha256": "6d1d3779a4250507d64ae6f0c6b4e36e7476a6a2bb98456a40813b012099fc31",
-      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
-      "last_drive_link": "https://drive.google.com/uc?id=15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
-      "action": "created",
-      "updates_count": 0,
-      "updated_at": "2026-12-26T14:14:25.195820+00:00"
+      "sha256": "2ed1757a546d327410727b3023e064ae866883496b13773e02c7800cf693b945",
+      "last_drive_id": "1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ",
+      "last_drive_link": "https://drive.google.com/file/d/1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 1,
+      "updated_at": "2026-12-27T06:05:08.579224+00:00"
     },
     "src/app/api/modules/route.ts": {
-      "sha256": "4f3ba0245cad029ddf3c398237e52f56f3e584b8bd0055cd4c897cbaa756ed80",
-      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
-      "last_drive_link": "https://drive.google.com/uc?id=15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
-      "action": "created",
-      "updates_count": 0,
-      "updated_at": "2026-12-26T14:14:25.195820+00:00"
+      "sha256": "e3d64cb4047837a80de48237141c909c56d9d241b7378461788fe2b7988ddbf8",
+      "last_drive_id": "1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ",
+      "last_drive_link": "https://drive.google.com/file/d/1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 1,
+      "updated_at": "2026-12-27T06:05:08.579224+00:00"
     },
     "src/app/api/webhook/[id]/route.ts": {
-      "sha256": "63812f2a5a53b082fc047329f5b29a19daaec708850a225a2ee63d378c8477b8",
-      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
-      "last_drive_link": "https://drive.google.com/uc?id=15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
-      "action": "created",
-      "updates_count": 0,
-      "updated_at": "2026-12-26T14:14:25.195820+00:00"
+      "sha256": "b0800553f2da68233c7d5929ab4af05e9733c8439ef283df40dd36f1bba863d5",
+      "last_drive_id": "1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ",
+      "last_drive_link": "https://drive.google.com/file/d/1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 1,
+      "updated_at": "2026-12-27T06:05:08.579224+00:00"
     },
     "src/app/api/workflows/[id]/route.ts": {
-      "sha256": "bb73ab1a2eaefc4f6f80f7920bf533a752cf4dceb72b2b5a3c956dfbf997a3e5",
-      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
-      "last_drive_link": "https://drive.google.com/uc?id=15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
-      "action": "created",
-      "updates_count": 0,
-      "updated_at": "2026-12-26T14:14:25.195820+00:00"
+      "sha256": "0000bae53258a8a62728349103b8d61a5cbcc87e82394373ef168a2c56d97429",
+      "last_drive_id": "1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ",
+      "last_drive_link": "https://drive.google.com/file/d/1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 1,
+      "updated_at": "2026-12-27T06:05:08.579224+00:00"
     },
     "src/app/api/workflows/route.ts": {
-      "sha256": "fa55336d2d616deb883d0c6f9dc40bcf1171e1dc5521181dc2d43537f4c8c95e",
-      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
-      "last_drive_link": "https://drive.google.com/uc?id=15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
-      "action": "created",
-      "updates_count": 0,
-      "updated_at": "2026-12-26T14:14:25.195820+00:00"
+      "sha256": "22b0845a0aa3797fcbd420771161772bae7cca6f2e02592616153f1c6b2b94b4",
+      "last_drive_id": "1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ",
+      "last_drive_link": "https://drive.google.com/file/d/1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 1,
+      "updated_at": "2026-12-27T06:05:08.579224+00:00"
     },
     "src/app/globals.css": {
       "sha256": "8c3916cb1a31411b4749ded0d70622bc9948df20dd750126e86f2bf656d0f62f",
@@ -274,12 +276,12 @@
       "updated_at": "2026-12-26T14:14:25.195820+00:00"
     },
     "src/app/login/page.tsx": {
-      "sha256": "667eb6eafc15f6e528560bf0c56e1fc6f2d15a47709493558b28ddf98ccbaa3a",
-      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
-      "last_drive_link": "https://drive.google.com/uc?id=15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
-      "action": "created",
-      "updates_count": 0,
-      "updated_at": "2026-12-26T14:14:25.195820+00:00"
+      "sha256": "967b5ceb1736933c0157ee9fb1eab0c1085afd91d984d59b45fe1bf1e1d1cea0",
+      "last_drive_id": "1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ",
+      "last_drive_link": "https://drive.google.com/file/d/1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 1,
+      "updated_at": "2026-12-27T06:05:08.579224+00:00"
     },
     "src/app/page.tsx": {
       "sha256": "cc80702eb967a2903994d1c44b99c196b820bb456924820567ca35b62e872f81",
@@ -298,20 +300,20 @@
       "updated_at": "2026-12-26T14:14:25.195820+00:00"
     },
     "src/components/AppShell.tsx": {
-      "sha256": "fa7f172368974529ba422ab7c928634322e4d9918d7ea60b66b5fde924bd4a9e",
-      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
-      "last_drive_link": "https://drive.google.com/uc?id=15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
-      "action": "created",
-      "updates_count": 0,
-      "updated_at": "2026-12-26T14:14:25.195820+00:00"
+      "sha256": "3636563f73df54b07a258bdc694021fe46c9886b96ae90fc72eb607ccc7da70c",
+      "last_drive_id": "1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ",
+      "last_drive_link": "https://drive.google.com/file/d/1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 1,
+      "updated_at": "2026-12-27T06:05:08.579224+00:00"
     },
     "src/components/DashboardClient.tsx": {
-      "sha256": "d1ee8ab8aa57708904c972bda83de8c53bb02ab0f8735eff6de419892fa7d27c",
-      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
-      "last_drive_link": "https://drive.google.com/uc?id=15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
-      "action": "created",
-      "updates_count": 0,
-      "updated_at": "2026-12-26T14:14:25.195820+00:00"
+      "sha256": "761210baf3f0e92dbab620e8aac6a4e7e8690f04e01f77eee09379109422b412",
+      "last_drive_id": "1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ",
+      "last_drive_link": "https://drive.google.com/file/d/1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 1,
+      "updated_at": "2026-12-27T06:05:08.579224+00:00"
     },
     "src/components/ThemeProvider.tsx": {
       "sha256": "49f5e3117840a08afdc7dd32b72d9b3bac4c6f920b15b9c93501bd7f113dbf33",
@@ -322,12 +324,12 @@
       "updated_at": "2026-12-26T14:14:25.195820+00:00"
     },
     "src/components/WorkflowBuilder.tsx": {
-      "sha256": "e6c274d2d11d740497f1aaa8aeb996972bcc4226c55c8a20067653f1207e4105",
-      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
-      "last_drive_link": "https://drive.google.com/uc?id=15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
-      "action": "created",
-      "updates_count": 0,
-      "updated_at": "2026-12-26T14:14:25.195820+00:00"
+      "sha256": "2773036ef72dbd5211ca5ee8215268ea7377b8ea275882b84e8e7ac42951146c",
+      "last_drive_id": "1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ",
+      "last_drive_link": "https://drive.google.com/file/d/1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 1,
+      "updated_at": "2026-12-27T06:05:08.579224+00:00"
     },
     "src/components/WorkflowsClient.tsx": {
       "sha256": "28cf3e21358930e18f50d70d8de985931f82d90bffa51a50ff0ba4ad826aed6e",
@@ -338,12 +340,12 @@
       "updated_at": "2026-12-26T14:14:25.195820+00:00"
     },
     "src/lib/auth.ts": {
-      "sha256": "674b25e384024e9b90f4039a2a38c192bb10277bc47c7a4ba425e7441ce8cd29",
-      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
-      "last_drive_link": "https://drive.google.com/uc?id=15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
-      "action": "created",
-      "updates_count": 0,
-      "updated_at": "2026-12-26T14:14:25.195820+00:00"
+      "sha256": "fb807933fe33d5ce82763c4e8d808311ff8e8c5ddcfaa40eeecc231b7f6700ca",
+      "last_drive_id": "1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ",
+      "last_drive_link": "https://drive.google.com/file/d/1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 1,
+      "updated_at": "2026-12-27T06:05:08.579224+00:00"
     },
     "src/lib/crypto.ts": {
       "sha256": "e0decb0cc836f50e0b8641bded667c2421a6e1deeab676c61ab404a3749be779",
@@ -386,20 +388,20 @@
       "updated_at": "2026-12-26T14:14:25.195820+00:00"
     },
     "src/lib/types.ts": {
-      "sha256": "41ae0093ffad08a745bf404b1276c7be5fa06818d452b07f657e84d5c9a7f621",
-      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
-      "last_drive_link": "https://drive.google.com/uc?id=15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
-      "action": "created",
-      "updates_count": 0,
-      "updated_at": "2026-12-26T14:14:25.195820+00:00"
+      "sha256": "ba0307f5cdaa52da34fdcb045f603fdc3bca4b202f61c37df87f86aed6f67980",
+      "last_drive_id": "1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ",
+      "last_drive_link": "https://drive.google.com/file/d/1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 1,
+      "updated_at": "2026-12-27T06:05:08.579224+00:00"
     },
     "src/lib/url-guard.ts": {
-      "sha256": "a2dc1fa75949b822730f0c126b38673c9227630cfabf3e9f7c2fe03d14707f22",
-      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
-      "last_drive_link": "https://drive.google.com/uc?id=15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
-      "action": "created",
-      "updates_count": 0,
-      "updated_at": "2026-12-26T14:14:25.195820+00:00"
+      "sha256": "ff9ca18581d903eb13aa7ea4c57af44cb486d36a48772258704a911a4dd2d416",
+      "last_drive_id": "1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ",
+      "last_drive_link": "https://drive.google.com/file/d/1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 1,
+      "updated_at": "2026-12-27T06:05:08.579224+00:00"
     },
     "src/lib/workflow-secrets.ts": {
       "sha256": "61dc8713133b2d730dba412e6c9cf93d81009ef8845eee8f6560dffff94f8f40",
@@ -410,12 +412,12 @@
       "updated_at": "2026-12-26T14:14:25.195820+00:00"
     },
     "src/middleware.ts": {
-      "sha256": "d0158856dcd869f6971beb5e41a4f7c01dec7bc8a4b806bb7a3f24c1e56ff4ae",
-      "last_drive_id": "15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
-      "last_drive_link": "https://drive.google.com/uc?id=15dSPeFls0QD8vF7XhD3VBVXgtpUfIirX",
-      "action": "created",
-      "updates_count": 0,
-      "updated_at": "2026-12-26T14:14:25.195820+00:00"
+      "sha256": "2e97c3c08f4bd8ae7590ea53fedcd480be0a66ec3ab1c7af752cb2f8ef5f1ab1",
+      "last_drive_id": "1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ",
+      "last_drive_link": "https://drive.google.com/file/d/1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 1,
+      "updated_at": "2026-12-27T06:05:08.579224+00:00"
     },
     "supabase/schema.sql": {
       "sha256": "3bee57e5f7f65a892cba95acd3cbb63b289ce2782a4619373308c8ca39f49f0d",
@@ -448,6 +450,110 @@
       "action": "created",
       "updates_count": 0,
       "updated_at": "2026-12-26T14:14:25.195820+00:00"
+    },
+    "Sparkflow_Updated_Files_2026-12-27_11-10-IST.md": {
+      "sha256": "da6eb8817b4e95e185236e6c620e808339121c40af67d9108ff58c14341bc6e9",
+      "last_drive_id": "1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ",
+      "last_drive_link": "https://drive.google.com/file/d/1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ/view?usp=sharing",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-27T06:05:08.579224+00:00"
+    },
+    "firebase.json": {
+      "sha256": "63c66bf2a1a47560e6b8e7ccb548e8b643d6170a36f3d61af77c480b25105916",
+      "last_drive_id": "1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ",
+      "last_drive_link": "https://drive.google.com/file/d/1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ/view?usp=sharing",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-27T06:05:08.579224+00:00"
+    },
+    "firebase/firestore.indexes.json": {
+      "sha256": "6130968479ea16d100e53abe35bd31540127fd9408951f10fbe341011c5d558d",
+      "last_drive_id": "1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ",
+      "last_drive_link": "https://drive.google.com/file/d/1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ/view?usp=sharing",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-27T06:05:08.579224+00:00"
+    },
+    "firebase/firestore.rules": {
+      "sha256": "1a8f8848f8f0eb6540b146e25b72da9b99d50293f69af16ea5cd09901c2b992c",
+      "last_drive_id": "1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ",
+      "last_drive_link": "https://drive.google.com/file/d/1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ/view?usp=sharing",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-27T06:05:08.579224+00:00"
+    },
+    "src/app/api/auth/config/route.ts": {
+      "sha256": "58e9ec8eb731d3a0dc3f16e4c4ab9a70e194f5cd369f4ddf6c544c10de853b4c",
+      "last_drive_id": "1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ",
+      "last_drive_link": "https://drive.google.com/file/d/1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ/view?usp=sharing",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-27T06:05:08.579224+00:00"
+    },
+    "src/app/api/auth/session/route.ts": {
+      "sha256": "54909fe8d36ae2d3b3a925c3346567e3236f009721fab59b23c8322c896ee07b",
+      "last_drive_id": "1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ",
+      "last_drive_link": "https://drive.google.com/file/d/1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ/view?usp=sharing",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-27T06:05:08.579224+00:00"
+    },
+    "src/app/layout.tsx": {
+      "sha256": "2a70ee4afffca057f5fd894063c3ac5e1509de1062dbffeb1e72a4704b5acd81",
+      "last_drive_id": "1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ",
+      "last_drive_link": "https://drive.google.com/file/d/1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ/view?usp=sharing",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-27T06:05:08.579224+00:00"
+    },
+    "src/components/AuthSessionSync.tsx": {
+      "sha256": "d9f53857a567d66ca9238ba399bb96238a28113cc34130dc6a1377f199fb8f27",
+      "last_drive_id": "1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ",
+      "last_drive_link": "https://drive.google.com/file/d/1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ/view?usp=sharing",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-27T06:05:08.579224+00:00"
+    },
+    "src/lib/firebase/bootstrap.ts": {
+      "sha256": "86f3f1be0696d966f7f8cb0813b7f7b9ebdfee1ec051eb72f317df2d97c37b42",
+      "last_drive_id": "1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ",
+      "last_drive_link": "https://drive.google.com/file/d/1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ/view?usp=sharing",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-27T06:05:08.579224+00:00"
+    },
+    "src/lib/firebase/client.ts": {
+      "sha256": "f201a249fde62b4cda9a00ed2bc051b6b48c1f9c974d0761daf99420cb16d718",
+      "last_drive_id": "1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ",
+      "last_drive_link": "https://drive.google.com/file/d/1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ/view?usp=sharing",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-27T06:05:08.579224+00:00"
+    },
+    "src/lib/firebase/config.ts": {
+      "sha256": "f032deb5f95c70a813cabb9d41624cbf9ca1a9484f385be6fbf76c9a60138017",
+      "last_drive_id": "1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ",
+      "last_drive_link": "https://drive.google.com/file/d/1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ/view?usp=sharing",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-27T06:05:08.579224+00:00"
+    },
+    "src/lib/firebase/firestore-rest.ts": {
+      "sha256": "6acf4b7b6ffea1eca44e7811f79d5cc23da5ae48e9cf4625056d163bf8b9099c",
+      "last_drive_id": "1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ",
+      "last_drive_link": "https://drive.google.com/file/d/1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ/view?usp=sharing",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-27T06:05:08.579224+00:00"
+    },
+    "src/lib/firebase/server-auth.ts": {
+      "sha256": "ef733cc536cee5362b82e0be5bb1863b3e1fc0c8dfe8569eca49c18c1cc5e5e4",
+      "last_drive_id": "1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ",
+      "last_drive_link": "https://drive.google.com/file/d/1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ/view?usp=sharing",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-27T06:05:08.579224+00:00"
     }
   },
   "runs": [
@@ -518,6 +624,82 @@
       "failed": [
         "src/app/layout.tsx: Push fail hua 'src/app/layout.tsx' ke liye (409): {\"message\":\"is at a2eb94637f1850db4936dfd0c9fbc3305e30c38f but expected 071cd45ecf3f3b5d3f4012fd76f5b4117fb779ab\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#create-or-update-file-contents\",\"status\":\"409\"}"
       ]
+    },
+    {
+      "timestamp": "2026-12-27T06:05:08.579224+00:00",
+      "drive_id": "1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ",
+      "drive_link": "https://drive.google.com/file/d/1p3Qy-TLgJtPXQ9mChgbHi3F7228LMdYJ/view?usp=sharing",
+      "created": [
+        "Sparkflow_Updated_Files_2026-12-27_11-10-IST.md",
+        "firebase.json",
+        "firebase/firestore.indexes.json",
+        "firebase/firestore.rules",
+        "src/app/api/auth/config/route.ts",
+        "src/app/api/auth/session/route.ts",
+        "src/app/layout.tsx",
+        "src/components/AuthSessionSync.tsx",
+        "src/lib/firebase/bootstrap.ts",
+        "src/lib/firebase/client.ts",
+        "src/lib/firebase/config.ts",
+        "src/lib/firebase/firestore-rest.ts",
+        "src/lib/firebase/server-auth.ts"
+      ],
+      "updated": [
+        ".dev.vars.example",
+        ".env.example",
+        ".gitignore",
+        "README.md",
+        "package.json",
+        "src/app/(app)/admin/logs/page.tsx",
+        "src/app/(app)/admin/modules/page.tsx",
+        "src/app/(app)/admin/page.tsx",
+        "src/app/(app)/admin/settings/page.tsx",
+        "src/app/(app)/admin/users/page.tsx",
+        "src/app/(app)/credentials/page.tsx",
+        "src/app/(app)/dashboard/page.tsx",
+        "src/app/(app)/logs/page.tsx",
+        "src/app/(app)/modules/page.tsx",
+        "src/app/(app)/workflows/[id]/page.tsx",
+        "src/app/(app)/workflows/new/page.tsx",
+        "src/app/api/admin/modules/[id]/route.ts",
+        "src/app/api/admin/modules/route.ts",
+        "src/app/api/admin/settings/route.ts",
+        "src/app/api/admin/users/route.ts",
+        "src/app/api/credentials/route.ts",
+        "src/app/api/modules/route.ts",
+        "src/app/api/webhook/[id]/route.ts",
+        "src/app/api/workflows/[id]/route.ts",
+        "src/app/api/workflows/route.ts",
+        "src/app/login/page.tsx",
+        "src/components/AppShell.tsx",
+        "src/components/DashboardClient.tsx",
+        "src/components/WorkflowBuilder.tsx",
+        "src/lib/auth.ts",
+        "src/lib/types.ts",
+        "src/lib/url-guard.ts",
+        "src/middleware.ts"
+      ],
+      "skipped": [
+        "next.config.ts",
+        "open-next.config.ts",
+        "postcss.config.mjs",
+        "src/app/(app)/admin/layout.tsx",
+        "src/app/(app)/layout.tsx",
+        "src/app/(app)/settings/page.tsx",
+        "src/app/(app)/workflows/page.tsx",
+        "src/app/globals.css",
+        "src/app/page.tsx",
+        "src/components/AdminModulesClient.tsx",
+        "src/components/ThemeProvider.tsx",
+        "src/components/WorkflowsClient.tsx",
+        "src/lib/crypto.ts",
+        "src/lib/template.ts",
+        "src/lib/workflow-secrets.ts",
+        "tailwind.config.ts",
+        "tsconfig.json",
+        "wrangler.jsonc"
+      ],
+      "failed": []
     }
   ]
 }
