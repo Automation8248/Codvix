@@ -10,7 +10,8 @@
     "1KpSdS_ksDcGXXVjPWYWvk604fs5E2TjA",
     "1Agd_pnS2In7_M0HWjUNO-OpvREZyR62j",
     "10PWkgD1q4ESnYtg8X80TLaNjooaRw874",
-    "1VIOnbn5_EZ9ygUgGD3MizDUJ9DiVj5Nh"
+    "1VIOnbn5_EZ9ygUgGD3MizDUJ9DiVj5Nh",
+    "1WzJTwQrUyibUsbEWbjStVMxn8u5H7uKW"
   ],
   "files": {
     ".dev.vars.example": {
@@ -302,12 +303,12 @@
       "updated_at": "2026-12-28T00:44:55.974881+00:00"
     },
     "src/components/AdminModulesClient.tsx": {
-      "sha256": "5b8807663e4eb685c197fd5c38b2a38752af8bf7714faada07453ed943f4c4d2",
-      "last_drive_id": "1isAaDC8Sltj5lYkGEqKCy16E2ttKoN-3",
-      "last_drive_link": "https://drive.google.com/file/d/1isAaDC8Sltj5lYkGEqKCy16E2ttKoN-3/view?usp=sharing",
+      "sha256": "401a39c6f9ab5e47a292f6170020d6547aa45ecaaf7aa6f9612f3ab2956bfb94",
+      "last_drive_id": "1WzJTwQrUyibUsbEWbjStVMxn8u5H7uKW",
+      "last_drive_link": "https://drive.google.com/file/d/1WzJTwQrUyibUsbEWbjStVMxn8u5H7uKW/view?usp=sharing",
       "action": "updated",
-      "updates_count": 2,
-      "updated_at": "2026-12-28T04:56:39.206770+00:00"
+      "updates_count": 3,
+      "updated_at": "2026-12-30T08:28:58.116945+00:00"
     },
     "src/components/AppShell.tsx": {
       "sha256": "682ebd003f71c300d09cef4e6450fc74f5fe00b598ebf3dbbf06e4eadb34a125",
@@ -638,12 +639,12 @@
       "updated_at": "2026-12-30T08:18:02.884985+00:00"
     },
     "src/components/AdminUsersClient.tsx": {
-      "sha256": "afd66e7c2cb4160c78ac0025036032c82d72704ac0018e0f6331a23d1918b13a",
-      "last_drive_id": "1isAaDC8Sltj5lYkGEqKCy16E2ttKoN-3",
-      "last_drive_link": "https://drive.google.com/file/d/1isAaDC8Sltj5lYkGEqKCy16E2ttKoN-3/view?usp=sharing",
+      "sha256": "3deedf0c50fac8e7c879bd947f92bf0fc46eb48a85f480322733d8b6750d3841",
+      "last_drive_id": "1WzJTwQrUyibUsbEWbjStVMxn8u5H7uKW",
+      "last_drive_link": "https://drive.google.com/file/d/1WzJTwQrUyibUsbEWbjStVMxn8u5H7uKW/view?usp=sharing",
       "action": "updated",
-      "updates_count": 1,
-      "updated_at": "2026-12-28T04:56:39.206770+00:00"
+      "updates_count": 2,
+      "updated_at": "2026-12-30T08:28:58.116945+00:00"
     },
     "src/components/CustomSelect.tsx": {
       "sha256": "b391be577dfae0d7c7f785c92d2b27f88c59e74c1fad2f60b5f82ffca1afcf37",
@@ -814,28 +815,28 @@
       "updated_at": "2026-12-28T04:56:39.206770+00:00"
     },
     "src/components/AdminGeneralClient.tsx": {
-      "sha256": "2a20d053f2b432ac562d0f07f751547cb3e7fd77c27cd80379935a4e6e2d1846",
-      "last_drive_id": "1isAaDC8Sltj5lYkGEqKCy16E2ttKoN-3",
-      "last_drive_link": "https://drive.google.com/file/d/1isAaDC8Sltj5lYkGEqKCy16E2ttKoN-3/view?usp=sharing",
-      "action": "created",
-      "updates_count": 0,
-      "updated_at": "2026-12-28T04:56:39.206770+00:00"
+      "sha256": "7d1f61c168daf3a9355b2c856f11bdfd233857114e425f27a13abe74cd9fc409",
+      "last_drive_id": "1WzJTwQrUyibUsbEWbjStVMxn8u5H7uKW",
+      "last_drive_link": "https://drive.google.com/file/d/1WzJTwQrUyibUsbEWbjStVMxn8u5H7uKW/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 1,
+      "updated_at": "2026-12-30T08:28:58.116945+00:00"
     },
     "src/components/AdminLogsClient.tsx": {
-      "sha256": "83977bee1e6b9ae634a3dae71b76ac80ec23b6e9191c51f6e12a98a156966350",
-      "last_drive_id": "1isAaDC8Sltj5lYkGEqKCy16E2ttKoN-3",
-      "last_drive_link": "https://drive.google.com/file/d/1isAaDC8Sltj5lYkGEqKCy16E2ttKoN-3/view?usp=sharing",
-      "action": "created",
-      "updates_count": 0,
-      "updated_at": "2026-12-28T04:56:39.206770+00:00"
+      "sha256": "59f4b8918eb326036057efa6e1401e0a600dd0ea46e4681f34a418744b3c585e",
+      "last_drive_id": "1WzJTwQrUyibUsbEWbjStVMxn8u5H7uKW",
+      "last_drive_link": "https://drive.google.com/file/d/1WzJTwQrUyibUsbEWbjStVMxn8u5H7uKW/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 1,
+      "updated_at": "2026-12-30T08:28:58.116945+00:00"
     },
     "src/components/AdminWorkflowsClient.tsx": {
-      "sha256": "44aee070fa5ea6f6977ff30cab325cfa1ce93c4ccfe485fd658b5495e673b56e",
-      "last_drive_id": "1isAaDC8Sltj5lYkGEqKCy16E2ttKoN-3",
-      "last_drive_link": "https://drive.google.com/file/d/1isAaDC8Sltj5lYkGEqKCy16E2ttKoN-3/view?usp=sharing",
-      "action": "created",
-      "updates_count": 0,
-      "updated_at": "2026-12-28T04:56:39.206770+00:00"
+      "sha256": "200af042565dbbb1430d0a9b84072c06daf3c1017825759fa28227f9976f6fd8",
+      "last_drive_id": "1WzJTwQrUyibUsbEWbjStVMxn8u5H7uKW",
+      "last_drive_link": "https://drive.google.com/file/d/1WzJTwQrUyibUsbEWbjStVMxn8u5H7uKW/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 1,
+      "updated_at": "2026-12-30T08:28:58.116945+00:00"
     },
     "src/components/AlertsClient.tsx": {
       "sha256": "8f0c483f17491e104767c959aa95bfa9b5364da75b74a54aa5221d0020edf18f",
@@ -1486,12 +1487,12 @@
       "updated_at": "2026-12-30T08:18:02.884985+00:00"
     },
     "src/components/admin/AdminShell.tsx": {
-      "sha256": "da6e017b2d78448b4ce9967302e2af08cc96eb5ceba7a65aaac32724fbdd3b1a",
-      "last_drive_id": "1VIOnbn5_EZ9ygUgGD3MizDUJ9DiVj5Nh",
-      "last_drive_link": "https://drive.google.com/file/d/1VIOnbn5_EZ9ygUgGD3MizDUJ9DiVj5Nh/view?usp=sharing",
-      "action": "created",
-      "updates_count": 0,
-      "updated_at": "2026-12-30T08:18:02.884985+00:00"
+      "sha256": "6158cea1837a1a40730cb840f63585102786486dfc0b698c8f622617b4a1672d",
+      "last_drive_id": "1WzJTwQrUyibUsbEWbjStVMxn8u5H7uKW",
+      "last_drive_link": "https://drive.google.com/file/d/1WzJTwQrUyibUsbEWbjStVMxn8u5H7uKW/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 1,
+      "updated_at": "2026-12-30T08:28:58.116945+00:00"
     },
     "src/components/admin/AdminTemplatesCmsClient.tsx": {
       "sha256": "7479b38f515595daadf0f4b982cb39dbca75e4172331e76b5512a9eec99ccb9e",
@@ -1534,12 +1535,12 @@
       "updated_at": "2026-12-30T08:18:02.884985+00:00"
     },
     "src/lib/admin-seed.ts": {
-      "sha256": "6cb78ccf3b3eec329cc904eb2486c46e95a246c83ba6748597f881a0ac4845fe",
-      "last_drive_id": "1VIOnbn5_EZ9ygUgGD3MizDUJ9DiVj5Nh",
-      "last_drive_link": "https://drive.google.com/file/d/1VIOnbn5_EZ9ygUgGD3MizDUJ9DiVj5Nh/view?usp=sharing",
-      "action": "created",
-      "updates_count": 0,
-      "updated_at": "2026-12-30T08:18:02.884985+00:00"
+      "sha256": "f5582a540cc298a72ebbb3320a864bafbb423b293b1725cf3486c3bd6b0a3ad0",
+      "last_drive_id": "1WzJTwQrUyibUsbEWbjStVMxn8u5H7uKW",
+      "last_drive_link": "https://drive.google.com/file/d/1WzJTwQrUyibUsbEWbjStVMxn8u5H7uKW/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 1,
+      "updated_at": "2026-12-30T08:28:58.116945+00:00"
     },
     "src/lib/admin-types.ts": {
       "sha256": "9379e7394ff42f250ab2ef1c944ca2a6fc67cd4f4094fd79d4a9c25269cdb285",
@@ -2247,6 +2248,83 @@
         "src/components/AdminModulesClient.tsx",
         "src/components/AdminUsersClient.tsx",
         "src/components/AdminWorkflowsClient.tsx"
+      ],
+      "failed": []
+    },
+    {
+      "timestamp": "2026-12-30T08:28:58.116945+00:00",
+      "drive_id": "1WzJTwQrUyibUsbEWbjStVMxn8u5H7uKW",
+      "drive_link": "https://drive.google.com/file/d/1WzJTwQrUyibUsbEWbjStVMxn8u5H7uKW/view?usp=sharing",
+      "created": [],
+      "updated": [
+        "src/components/AdminGeneralClient.tsx",
+        "src/components/AdminLogsClient.tsx",
+        "src/components/AdminModulesClient.tsx",
+        "src/components/AdminUsersClient.tsx",
+        "src/components/AdminWorkflowsClient.tsx",
+        "src/components/admin/AdminShell.tsx",
+        "src/lib/admin-seed.ts"
+      ],
+      "skipped": [
+        "README.md",
+        "firebase/firestore.rules",
+        "src/app/(app)/admin/app-requests/page.tsx",
+        "src/app/(app)/admin/audit-logs/page.tsx",
+        "src/app/(app)/admin/broadcasts/page.tsx",
+        "src/app/(app)/admin/cms/page.tsx",
+        "src/app/(app)/admin/coupons/page.tsx",
+        "src/app/(app)/admin/feature-flags/page.tsx",
+        "src/app/(app)/admin/general/page.tsx",
+        "src/app/(app)/admin/health/page.tsx",
+        "src/app/(app)/admin/layout.tsx",
+        "src/app/(app)/admin/logs/page.tsx",
+        "src/app/(app)/admin/modules/page.tsx",
+        "src/app/(app)/admin/oauth/page.tsx",
+        "src/app/(app)/admin/page.tsx",
+        "src/app/(app)/admin/plans/page.tsx",
+        "src/app/(app)/admin/quotas/page.tsx",
+        "src/app/(app)/admin/roles/page.tsx",
+        "src/app/(app)/admin/security/page.tsx",
+        "src/app/(app)/admin/settings/page.tsx",
+        "src/app/(app)/admin/templates/page.tsx",
+        "src/app/(app)/admin/tickets/page.tsx",
+        "src/app/(app)/admin/transactions/page.tsx",
+        "src/app/(app)/admin/users/page.tsx",
+        "src/app/(app)/admin/workflows/page.tsx",
+        "src/app/(app)/admin/workspaces/page.tsx",
+        "src/app/api/admin/audit-logs/route.ts",
+        "src/app/api/admin/health/route.ts",
+        "src/app/api/admin/logs/route.ts",
+        "src/app/api/admin/modules/[id]/route.ts",
+        "src/app/api/admin/modules/import/route.ts",
+        "src/app/api/admin/modules/route.ts",
+        "src/app/api/admin/settings/route.ts",
+        "src/app/api/admin/users/route.ts",
+        "src/app/api/admin/workflows/route.ts",
+        "src/components/AdminSettingsClient.tsx",
+        "src/components/AppShell.tsx",
+        "src/components/admin/AdminAppRequestsClient.tsx",
+        "src/components/admin/AdminAuditLogsClient.tsx",
+        "src/components/admin/AdminBroadcastsClient.tsx",
+        "src/components/admin/AdminCmsClient.tsx",
+        "src/components/admin/AdminConfirmDialog.tsx",
+        "src/components/admin/AdminCouponsClient.tsx",
+        "src/components/admin/AdminDashboardClient.tsx",
+        "src/components/admin/AdminFeatureFlagsClient.tsx",
+        "src/components/admin/AdminHealthClient.tsx",
+        "src/components/admin/AdminOAuthClient.tsx",
+        "src/components/admin/AdminPlansClient.tsx",
+        "src/components/admin/AdminProvider.tsx",
+        "src/components/admin/AdminQuotasClient.tsx",
+        "src/components/admin/AdminRolesClient.tsx",
+        "src/components/admin/AdminSecurityClient.tsx",
+        "src/components/admin/AdminTemplatesCmsClient.tsx",
+        "src/components/admin/AdminTicketsClient.tsx",
+        "src/components/admin/AdminTransactionsClient.tsx",
+        "src/components/admin/AdminWorkspacesClient.tsx",
+        "src/lib/admin-mask.ts",
+        "src/lib/admin-types.ts",
+        "src/lib/types.ts"
       ],
       "failed": []
     }
