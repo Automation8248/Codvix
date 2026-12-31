@@ -16,7 +16,8 @@
     "165RiWo8sva8PzM0fn2zy2fl5Gbw8C8UW",
     "1sTtJt-E-L27XV5HIzYcKxm6-Ay-Aba_r",
     "1pWFUC6Iob6GJdiytJmgvPUFZQvVFyf9q",
-    "1wUKNpoDip48jx4-plJ2azwo5wROMg35S"
+    "1wUKNpoDip48jx4-plJ2azwo5wROMg35S",
+    "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u"
   ],
   "files": {
     ".dev.vars.example": {
@@ -92,52 +93,52 @@
       "updated_at": "2026-12-26T14:14:25.195820+00:00"
     },
     "src/app/(app)/admin/layout.tsx": {
-      "sha256": "5387db9d5d464c154db00ce8281e59850b17e34ffb9fa76bf0623f7aa976c484",
-      "last_drive_id": "1pWFUC6Iob6GJdiytJmgvPUFZQvVFyf9q",
-      "last_drive_link": "https://drive.google.com/file/d/1pWFUC6Iob6GJdiytJmgvPUFZQvVFyf9q/view?usp=sharing",
-      "action": "updated",
-      "updates_count": 4,
-      "updated_at": "2026-12-31T18:23:49.941309+00:00"
-    },
-    "src/app/(app)/admin/logs/page.tsx": {
-      "sha256": "a377cb36751d175ed1e121ddc65f5f3fddb959ce1754dc318c80fd29c7528375",
-      "last_drive_id": "1isAaDC8Sltj5lYkGEqKCy16E2ttKoN-3",
-      "last_drive_link": "https://drive.google.com/file/d/1isAaDC8Sltj5lYkGEqKCy16E2ttKoN-3/view?usp=sharing",
-      "action": "updated",
-      "updates_count": 4,
-      "updated_at": "2026-12-28T04:56:39.206770+00:00"
-    },
-    "src/app/(app)/admin/modules/page.tsx": {
-      "sha256": "3d017fca911e0d3373e7f2e9977a8cd3525900892810bdc47e8f232a6c3b6766",
-      "last_drive_id": "1pWFUC6Iob6GJdiytJmgvPUFZQvVFyf9q",
-      "last_drive_link": "https://drive.google.com/file/d/1pWFUC6Iob6GJdiytJmgvPUFZQvVFyf9q/view?usp=sharing",
-      "action": "updated",
-      "updates_count": 3,
-      "updated_at": "2026-12-31T18:23:49.941309+00:00"
-    },
-    "src/app/(app)/admin/page.tsx": {
-      "sha256": "028a7e1939286879c2484b7f1e1a4744cf3c023199187825ab8cda94374aad20",
-      "last_drive_id": "1pWFUC6Iob6GJdiytJmgvPUFZQvVFyf9q",
-      "last_drive_link": "https://drive.google.com/file/d/1pWFUC6Iob6GJdiytJmgvPUFZQvVFyf9q/view?usp=sharing",
-      "action": "updated",
-      "updates_count": 6,
-      "updated_at": "2026-12-31T18:23:49.941309+00:00"
-    },
-    "src/app/(app)/admin/settings/page.tsx": {
-      "sha256": "d5d359d08dc87a60043e66e5a088d43eccd9c94ca46c470c50244807f13eafcb",
-      "last_drive_id": "1pWFUC6Iob6GJdiytJmgvPUFZQvVFyf9q",
-      "last_drive_link": "https://drive.google.com/file/d/1pWFUC6Iob6GJdiytJmgvPUFZQvVFyf9q/view?usp=sharing",
-      "action": "updated",
-      "updates_count": 3,
-      "updated_at": "2026-12-31T18:23:49.941309+00:00"
-    },
-    "src/app/(app)/admin/users/page.tsx": {
-      "sha256": "c095deb7f1e08893cdf8efecb2e1234fd72cba2eb269e82bb179cc7403dacbb7",
-      "last_drive_id": "1pWFUC6Iob6GJdiytJmgvPUFZQvVFyf9q",
-      "last_drive_link": "https://drive.google.com/file/d/1pWFUC6Iob6GJdiytJmgvPUFZQvVFyf9q/view?usp=sharing",
+      "sha256": "fd2a4d7c5d3a0d2e869f6826206d664e07906fe874bf9c03880bb5cd5be47987",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
       "action": "updated",
       "updates_count": 5,
-      "updated_at": "2026-12-31T18:23:49.941309+00:00"
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
+    },
+    "src/app/(app)/admin/logs/page.tsx": {
+      "sha256": "c6dd0cec989871b1a95e25fe433f06bbcc89bf705feb645c3ae37f9e060d3e60",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 5,
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
+    },
+    "src/app/(app)/admin/modules/page.tsx": {
+      "sha256": "189a8b8dac41be3f4e612841115c73445589dd58331811d23b18b0d789b590c9",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 4,
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
+    },
+    "src/app/(app)/admin/page.tsx": {
+      "sha256": "927f34c655b1ef48436d4e30e52ce9cd53364106e5178c8d1a6424c7f9d36588",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 7,
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
+    },
+    "src/app/(app)/admin/settings/page.tsx": {
+      "sha256": "441223c77be2988a2b221436c5d82bd94262751de1d4a7b317bf55ecd01b58dc",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 4,
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
+    },
+    "src/app/(app)/admin/users/page.tsx": {
+      "sha256": "4f9220808c3cc73844ff0c4dd29a801e87c5e75facc3aecda93a529ec770c677",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 6,
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
     },
     "src/app/(app)/credentials/page.tsx": {
       "sha256": "2092b8cad3657a869e04a3b19db4447700ae0a1a64bb0ae34a781541cbb7e03c",
@@ -220,28 +221,28 @@
       "updated_at": "2026-12-30T06:28:50.000611+00:00"
     },
     "src/app/api/admin/modules/route.ts": {
-      "sha256": "2178a99fcf734679bc7ef2558f487de8546225ff6f60709483608ca9ffe2c30f",
-      "last_drive_id": "1pWFUC6Iob6GJdiytJmgvPUFZQvVFyf9q",
-      "last_drive_link": "https://drive.google.com/file/d/1pWFUC6Iob6GJdiytJmgvPUFZQvVFyf9q/view?usp=sharing",
-      "action": "updated",
-      "updates_count": 3,
-      "updated_at": "2026-12-31T18:23:49.941309+00:00"
-    },
-    "src/app/api/admin/settings/route.ts": {
-      "sha256": "111d891e66379dd01cdaf9c7566c102d7bec07e72559accdec27f6ae5de9ba9d",
-      "last_drive_id": "1pWFUC6Iob6GJdiytJmgvPUFZQvVFyf9q",
-      "last_drive_link": "https://drive.google.com/file/d/1pWFUC6Iob6GJdiytJmgvPUFZQvVFyf9q/view?usp=sharing",
-      "action": "updated",
-      "updates_count": 5,
-      "updated_at": "2026-12-31T18:23:49.941309+00:00"
-    },
-    "src/app/api/admin/users/route.ts": {
-      "sha256": "a219cb4b2cb242a2a00ff3e60dfb1b218ee7451b048e6b9c8efa1ab0dd3912fc",
-      "last_drive_id": "1pWFUC6Iob6GJdiytJmgvPUFZQvVFyf9q",
-      "last_drive_link": "https://drive.google.com/file/d/1pWFUC6Iob6GJdiytJmgvPUFZQvVFyf9q/view?usp=sharing",
+      "sha256": "34f26645eff85a5e188dda56338c2e4e69a75689fb9901cc03c56ad086137b7e",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
       "action": "updated",
       "updates_count": 4,
-      "updated_at": "2026-12-31T18:23:49.941309+00:00"
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
+    },
+    "src/app/api/admin/settings/route.ts": {
+      "sha256": "2f3bb6723202d868c8a93fb83a4bed266a57496fce6e5e5c0c4fb0dd2582b062",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 6,
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
+    },
+    "src/app/api/admin/users/route.ts": {
+      "sha256": "6475e6ae2f333bf3d88f02c05d61a7d8c34d09208e9f64b61f84b5fa28045e7b",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 5,
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
     },
     "src/app/api/credentials/route.ts": {
       "sha256": "c50e1659eea741b71d020cdaa210ec73387741ffbd153799906f6a725afcb06c",
@@ -604,12 +605,12 @@
       "updated_at": "2026-12-28T04:56:39.206770+00:00"
     },
     "src/app/api/admin/modules/import/route.ts": {
-      "sha256": "ebb60c3fe67581325c55fd026928e7c3c5af9a25b33a15325d2cbe6dbf96fa5b",
-      "last_drive_id": "10PWkgD1q4ESnYtg8X80TLaNjooaRw874",
-      "last_drive_link": "https://drive.google.com/file/d/10PWkgD1q4ESnYtg8X80TLaNjooaRw874/view?usp=sharing",
+      "sha256": "761ae032f279f620735827f0b7cac3068ca9906fbee06e8f104fbe07dfaed96d",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
       "action": "updated",
-      "updates_count": 3,
-      "updated_at": "2026-12-30T06:28:50.000611+00:00"
+      "updates_count": 4,
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
     },
     "src/app/api/settings/route.ts": {
       "sha256": "d6324c2360b85a931f13a331aeaae7b74999f75abe7a7407eee3276e3be931e3",
@@ -772,20 +773,20 @@
       "updated_at": "2026-12-28T02:30:31.225034+00:00"
     },
     "src/app/(app)/admin/general/page.tsx": {
-      "sha256": "7c423102c44f8607fc3da8ece89e9bb8cebbb69bac30d0e661c90afa21db55bb",
-      "last_drive_id": "1isAaDC8Sltj5lYkGEqKCy16E2ttKoN-3",
-      "last_drive_link": "https://drive.google.com/file/d/1isAaDC8Sltj5lYkGEqKCy16E2ttKoN-3/view?usp=sharing",
-      "action": "created",
-      "updates_count": 0,
-      "updated_at": "2026-12-28T04:56:39.206770+00:00"
+      "sha256": "441223c77be2988a2b221436c5d82bd94262751de1d4a7b317bf55ecd01b58dc",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 1,
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
     },
     "src/app/(app)/admin/workflows/page.tsx": {
-      "sha256": "0d69b31a4af5fd878ee9e582bc88137fb99bba5e9d6956ba6474f08709981439",
-      "last_drive_id": "1isAaDC8Sltj5lYkGEqKCy16E2ttKoN-3",
-      "last_drive_link": "https://drive.google.com/file/d/1isAaDC8Sltj5lYkGEqKCy16E2ttKoN-3/view?usp=sharing",
-      "action": "created",
-      "updates_count": 0,
-      "updated_at": "2026-12-28T04:56:39.206770+00:00"
+      "sha256": "39d26d84d0584ff2e3992ff825870d76329deaad05a3df732da50bfa894607d9",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 1,
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
     },
     "src/app/(app)/alerts/page.tsx": {
       "sha256": "0c0e5365f5d2d23f532718498821d4b1aeebd4679300fe16bef4404a4be037de",
@@ -796,20 +797,20 @@
       "updated_at": "2026-12-28T04:56:39.206770+00:00"
     },
     "src/app/api/admin/logs/route.ts": {
-      "sha256": "26cfe8fe9b30ce410efeb5e81e297b2c05a7f195df2f5b0204cbbe148cfffb30",
-      "last_drive_id": "1VIOnbn5_EZ9ygUgGD3MizDUJ9DiVj5Nh",
-      "last_drive_link": "https://drive.google.com/file/d/1VIOnbn5_EZ9ygUgGD3MizDUJ9DiVj5Nh/view?usp=sharing",
+      "sha256": "80983980dd5933b92b1342f3d197f1f5720aa849799cfb6b736b61c9281192ac",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
       "action": "updated",
-      "updates_count": 3,
-      "updated_at": "2026-12-30T08:18:02.884985+00:00"
+      "updates_count": 4,
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
     },
     "src/app/api/admin/workflows/route.ts": {
-      "sha256": "4325d1c09e999874767a14c93120047d3e3a688601a8e961f144222063e1ee4b",
-      "last_drive_id": "1isAaDC8Sltj5lYkGEqKCy16E2ttKoN-3",
-      "last_drive_link": "https://drive.google.com/file/d/1isAaDC8Sltj5lYkGEqKCy16E2ttKoN-3/view?usp=sharing",
-      "action": "created",
-      "updates_count": 0,
-      "updated_at": "2026-12-28T04:56:39.206770+00:00"
+      "sha256": "f82e303c26828a6926bb4f866c693eab167f03c82c1ad2e6f23386c32c74784d",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 1,
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
     },
     "src/app/api/alerts/test/route.ts": {
       "sha256": "b3d2794dad91d3a98d90d9073734e94600ccf7890b6723840dcce0c8237ba4fd",
@@ -1228,12 +1229,12 @@
       "updated_at": "2026-12-30T06:28:50.000611+00:00"
     },
     "src/app/(app)/admin/app-requests/page.tsx": {
-      "sha256": "e39cbba76dfcbddc3d6b5dffe9d3e637111b312a191c1b71fa2003b2d8f63d3d",
-      "last_drive_id": "1VIOnbn5_EZ9ygUgGD3MizDUJ9DiVj5Nh",
-      "last_drive_link": "https://drive.google.com/file/d/1VIOnbn5_EZ9ygUgGD3MizDUJ9DiVj5Nh/view?usp=sharing",
-      "action": "created",
-      "updates_count": 0,
-      "updated_at": "2026-12-30T08:18:02.884985+00:00"
+      "sha256": "47622959a3c53ba0f798d0dac4ba3200ec8b3960d9775fa9974235633a8a9c2f",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 1,
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
     },
     "src/app/(app)/admin/audit-logs/page.tsx": {
       "sha256": "dad213372b60c11d82a5f1f08cf90dbda9d82aa863c5874fb963f97933d841eb",
@@ -1244,28 +1245,28 @@
       "updated_at": "2026-12-30T08:18:02.884985+00:00"
     },
     "src/app/(app)/admin/broadcasts/page.tsx": {
-      "sha256": "66895a2f6df5c0d00155e1c90a11ef47a17b0151e4db4111330687a7c457d5b3",
-      "last_drive_id": "1VIOnbn5_EZ9ygUgGD3MizDUJ9DiVj5Nh",
-      "last_drive_link": "https://drive.google.com/file/d/1VIOnbn5_EZ9ygUgGD3MizDUJ9DiVj5Nh/view?usp=sharing",
-      "action": "created",
-      "updates_count": 0,
-      "updated_at": "2026-12-30T08:18:02.884985+00:00"
+      "sha256": "3c98580d53ed244766d619ea07516bc86e44e64f4fcfff3552f2628c0f786496",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 1,
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
     },
     "src/app/(app)/admin/cms/page.tsx": {
-      "sha256": "7b9f51ea84f6d60a44a9274a66df4b2b949b8b4d15c5ed8c6d4bbbd334c89663",
-      "last_drive_id": "1VIOnbn5_EZ9ygUgGD3MizDUJ9DiVj5Nh",
-      "last_drive_link": "https://drive.google.com/file/d/1VIOnbn5_EZ9ygUgGD3MizDUJ9DiVj5Nh/view?usp=sharing",
-      "action": "created",
-      "updates_count": 0,
-      "updated_at": "2026-12-30T08:18:02.884985+00:00"
+      "sha256": "f3a17f7e5a624f943beda969bf01aacf043588719460f2cf753add1cbc661ab0",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 1,
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
     },
     "src/app/(app)/admin/coupons/page.tsx": {
-      "sha256": "e6b53e006a1bda980b5df3cf0839647d0f1677100006dd75b5a2a57ab3ef6c29",
-      "last_drive_id": "1VIOnbn5_EZ9ygUgGD3MizDUJ9DiVj5Nh",
-      "last_drive_link": "https://drive.google.com/file/d/1VIOnbn5_EZ9ygUgGD3MizDUJ9DiVj5Nh/view?usp=sharing",
-      "action": "created",
-      "updates_count": 0,
-      "updated_at": "2026-12-30T08:18:02.884985+00:00"
+      "sha256": "2a236e5e8fc47be480941911db82b6b1c917917cdf0d511a4405bff218c662f3",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 1,
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
     },
     "src/app/(app)/admin/feature-flags/page.tsx": {
       "sha256": "6432a02fc6d5d16fd2b99607f8fdd9a78442711b2c386442213b1297dcb5f369",
@@ -1276,36 +1277,36 @@
       "updated_at": "2026-12-30T08:18:02.884985+00:00"
     },
     "src/app/(app)/admin/health/page.tsx": {
-      "sha256": "16cee7345d155b5102a57047295d7e54b54b04c8f25a8b1d6ecb0e59168294cd",
-      "last_drive_id": "1pWFUC6Iob6GJdiytJmgvPUFZQvVFyf9q",
-      "last_drive_link": "https://drive.google.com/file/d/1pWFUC6Iob6GJdiytJmgvPUFZQvVFyf9q/view?usp=sharing",
+      "sha256": "19f10f58833ebf1804ae0555d2d15e0320f516dfe216e946a7285d85ed9b7440",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
       "action": "updated",
-      "updates_count": 1,
-      "updated_at": "2026-12-31T18:23:49.941309+00:00"
+      "updates_count": 2,
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
     },
     "src/app/(app)/admin/oauth/page.tsx": {
-      "sha256": "b68fca8154c80e7d6e5df8d4a3ad0de75128cca98335d1f8b223b7686ec9d993",
-      "last_drive_id": "1VIOnbn5_EZ9ygUgGD3MizDUJ9DiVj5Nh",
-      "last_drive_link": "https://drive.google.com/file/d/1VIOnbn5_EZ9ygUgGD3MizDUJ9DiVj5Nh/view?usp=sharing",
-      "action": "created",
-      "updates_count": 0,
-      "updated_at": "2026-12-30T08:18:02.884985+00:00"
-    },
-    "src/app/(app)/admin/plans/page.tsx": {
-      "sha256": "c47f934b0439f47628766e56d99a2cb931f7cb9da7384996c8e49180b259a558",
-      "last_drive_id": "1pWFUC6Iob6GJdiytJmgvPUFZQvVFyf9q",
-      "last_drive_link": "https://drive.google.com/file/d/1pWFUC6Iob6GJdiytJmgvPUFZQvVFyf9q/view?usp=sharing",
+      "sha256": "2fc42f449614ff9a0a3481441e3c9f354405fbc88a495e29d4584e282369ddc3",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
       "action": "updated",
       "updates_count": 1,
-      "updated_at": "2026-12-31T18:23:49.941309+00:00"
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
+    },
+    "src/app/(app)/admin/plans/page.tsx": {
+      "sha256": "bd7a4b952d0e53007bb0ff4f3ea8eb5e8e047bef50603791cd31424d5300a03a",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 2,
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
     },
     "src/app/(app)/admin/quotas/page.tsx": {
-      "sha256": "de24c3e77b7eda5e6cef8fe5f39a2f090206aa284b7611646cf4424eba7d9ec6",
-      "last_drive_id": "1VIOnbn5_EZ9ygUgGD3MizDUJ9DiVj5Nh",
-      "last_drive_link": "https://drive.google.com/file/d/1VIOnbn5_EZ9ygUgGD3MizDUJ9DiVj5Nh/view?usp=sharing",
-      "action": "created",
-      "updates_count": 0,
-      "updated_at": "2026-12-30T08:18:02.884985+00:00"
+      "sha256": "58e0749a8aff4bbcf255bbdc0e2a18c55008098d14c2c07004bfee77e05f943a",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 1,
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
     },
     "src/app/(app)/admin/roles/page.tsx": {
       "sha256": "22307884689c0d598264d42589f307af23ace018c13bf852844c1864d5b4ac62",
@@ -1316,68 +1317,68 @@
       "updated_at": "2026-12-30T08:18:02.884985+00:00"
     },
     "src/app/(app)/admin/security/page.tsx": {
-      "sha256": "640f463cbd13f6375e45c9869dfb3b177c0692528c2cbe647ba9400c47c4f2ef",
-      "last_drive_id": "1VIOnbn5_EZ9ygUgGD3MizDUJ9DiVj5Nh",
-      "last_drive_link": "https://drive.google.com/file/d/1VIOnbn5_EZ9ygUgGD3MizDUJ9DiVj5Nh/view?usp=sharing",
-      "action": "created",
-      "updates_count": 0,
-      "updated_at": "2026-12-30T08:18:02.884985+00:00"
-    },
-    "src/app/(app)/admin/templates/page.tsx": {
-      "sha256": "e3cf3d37f895757a30ffef31379283b0441618112a75b5d3dea78aaf03272e72",
-      "last_drive_id": "1VIOnbn5_EZ9ygUgGD3MizDUJ9DiVj5Nh",
-      "last_drive_link": "https://drive.google.com/file/d/1VIOnbn5_EZ9ygUgGD3MizDUJ9DiVj5Nh/view?usp=sharing",
-      "action": "created",
-      "updates_count": 0,
-      "updated_at": "2026-12-30T08:18:02.884985+00:00"
-    },
-    "src/app/(app)/admin/tickets/page.tsx": {
-      "sha256": "41a27a51a2def3656cbbbc24ea2476c51b7ad38aa8bd6a5271b10aeb63eb9dfa",
-      "last_drive_id": "1VIOnbn5_EZ9ygUgGD3MizDUJ9DiVj5Nh",
-      "last_drive_link": "https://drive.google.com/file/d/1VIOnbn5_EZ9ygUgGD3MizDUJ9DiVj5Nh/view?usp=sharing",
-      "action": "created",
-      "updates_count": 0,
-      "updated_at": "2026-12-30T08:18:02.884985+00:00"
-    },
-    "src/app/(app)/admin/transactions/page.tsx": {
-      "sha256": "ca22332b2cd89faae7f8c8a482dcef8c05ad50539014835c1361e1367152fe53",
-      "last_drive_id": "1VIOnbn5_EZ9ygUgGD3MizDUJ9DiVj5Nh",
-      "last_drive_link": "https://drive.google.com/file/d/1VIOnbn5_EZ9ygUgGD3MizDUJ9DiVj5Nh/view?usp=sharing",
-      "action": "created",
-      "updates_count": 0,
-      "updated_at": "2026-12-30T08:18:02.884985+00:00"
-    },
-    "src/app/(app)/admin/workspaces/page.tsx": {
-      "sha256": "952501a301cfec1336be989955048c0790e21355b389fdba178392de99c176a7",
-      "last_drive_id": "1VIOnbn5_EZ9ygUgGD3MizDUJ9DiVj5Nh",
-      "last_drive_link": "https://drive.google.com/file/d/1VIOnbn5_EZ9ygUgGD3MizDUJ9DiVj5Nh/view?usp=sharing",
-      "action": "created",
-      "updates_count": 0,
-      "updated_at": "2026-12-30T08:18:02.884985+00:00"
-    },
-    "src/app/api/admin/audit-logs/route.ts": {
-      "sha256": "596a03b85c040e6b53be07bde1257f573c39f384ae111eb43b6a0ff3883c0efc",
-      "last_drive_id": "1VIOnbn5_EZ9ygUgGD3MizDUJ9DiVj5Nh",
-      "last_drive_link": "https://drive.google.com/file/d/1VIOnbn5_EZ9ygUgGD3MizDUJ9DiVj5Nh/view?usp=sharing",
-      "action": "created",
-      "updates_count": 0,
-      "updated_at": "2026-12-30T08:18:02.884985+00:00"
-    },
-    "src/app/api/admin/health/route.ts": {
-      "sha256": "77b561311500a8c5822092775e33b86306fdb958a9e927287b4443ad0e9ea1d4",
-      "last_drive_id": "1pWFUC6Iob6GJdiytJmgvPUFZQvVFyf9q",
-      "last_drive_link": "https://drive.google.com/file/d/1pWFUC6Iob6GJdiytJmgvPUFZQvVFyf9q/view?usp=sharing",
+      "sha256": "2239c019b6ecc531bcbca7ff449e02a299c44f1e35ae92f07d7c151f58b9a1c5",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
       "action": "updated",
       "updates_count": 1,
-      "updated_at": "2026-12-31T18:23:49.941309+00:00"
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
+    },
+    "src/app/(app)/admin/templates/page.tsx": {
+      "sha256": "949115c1770f30ddafc275c243e405d760a8d34a0dc66a2973ea6c18c77938be",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 1,
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
+    },
+    "src/app/(app)/admin/tickets/page.tsx": {
+      "sha256": "fc3fe7352a6a57419ccd057f94b71c430cfbdc3204a78ad4f86d03176df1c950",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 1,
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
+    },
+    "src/app/(app)/admin/transactions/page.tsx": {
+      "sha256": "a1b05080f1c822c1da7844cd8dbd99900caf01ac77a713ebe45ae5be7bf62818",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 1,
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
+    },
+    "src/app/(app)/admin/workspaces/page.tsx": {
+      "sha256": "00a2a727a256af411d73b0da4414d479a7b5bdb80fb6719eb4be044d357f51fb",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 1,
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
+    },
+    "src/app/api/admin/audit-logs/route.ts": {
+      "sha256": "a74745458adffb3358356cb7aa23291bf7e848fa2f64569b1c4544e612f547aa",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 1,
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
+    },
+    "src/app/api/admin/health/route.ts": {
+      "sha256": "bec7db118a031f29adc2c1b443e3d583e91be989342b4184518ee372085f6b9c",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 2,
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
     },
     "src/components/admin/AdminAppRequestsClient.tsx": {
-      "sha256": "397d3a34d5aff553a22a121ee0d2ede169f11c6194caf760715b7db45e350070",
-      "last_drive_id": "1VIOnbn5_EZ9ygUgGD3MizDUJ9DiVj5Nh",
-      "last_drive_link": "https://drive.google.com/file/d/1VIOnbn5_EZ9ygUgGD3MizDUJ9DiVj5Nh/view?usp=sharing",
-      "action": "created",
-      "updates_count": 0,
-      "updated_at": "2026-12-30T08:18:02.884985+00:00"
+      "sha256": "85d60b87cc8c3b94d1e7db78b96c42bfb06f04fdfdd98dde843cb2a761eb7ca4",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 1,
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
     },
     "src/components/admin/AdminAuditLogsClient.tsx": {
       "sha256": "746ed90a8faf43b8ab79db75be8f779a98887e22458a27477529fa700f73d7dc",
@@ -1388,20 +1389,20 @@
       "updated_at": "2026-12-30T08:18:02.884985+00:00"
     },
     "src/components/admin/AdminBroadcastsClient.tsx": {
-      "sha256": "e1eaed0162cb691a3d2727f84ad4dd4c677cf150857f0792a1b418ad2f0b4ca5",
-      "last_drive_id": "1VIOnbn5_EZ9ygUgGD3MizDUJ9DiVj5Nh",
-      "last_drive_link": "https://drive.google.com/file/d/1VIOnbn5_EZ9ygUgGD3MizDUJ9DiVj5Nh/view?usp=sharing",
-      "action": "created",
-      "updates_count": 0,
-      "updated_at": "2026-12-30T08:18:02.884985+00:00"
+      "sha256": "72e6e177314a839fee383e40bbcc06d336abf86ec0c46a777cd1d037830c0892",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 1,
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
     },
     "src/components/admin/AdminCmsClient.tsx": {
-      "sha256": "d250ebfc8a7fe323551858956a8227d4928d133e35d0930226288baf4521f161",
-      "last_drive_id": "1VIOnbn5_EZ9ygUgGD3MizDUJ9DiVj5Nh",
-      "last_drive_link": "https://drive.google.com/file/d/1VIOnbn5_EZ9ygUgGD3MizDUJ9DiVj5Nh/view?usp=sharing",
-      "action": "created",
-      "updates_count": 0,
-      "updated_at": "2026-12-30T08:18:02.884985+00:00"
+      "sha256": "e3104b5c4bffd8d90950d39f9df6278143f5bb0d12bfb8a7807821152ec8376a",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 1,
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
     },
     "src/components/admin/AdminConfirmDialog.tsx": {
       "sha256": "cba5e5725517d942815488741038796a463053de81c78dc7f9e8b901a7ab6fd4",
@@ -1412,20 +1413,20 @@
       "updated_at": "2026-12-30T08:18:02.884985+00:00"
     },
     "src/components/admin/AdminCouponsClient.tsx": {
-      "sha256": "58da2b7ee7f946e084c42a17277975f400136f2534a714c3582cc20c8da3fe70",
-      "last_drive_id": "1VIOnbn5_EZ9ygUgGD3MizDUJ9DiVj5Nh",
-      "last_drive_link": "https://drive.google.com/file/d/1VIOnbn5_EZ9ygUgGD3MizDUJ9DiVj5Nh/view?usp=sharing",
-      "action": "created",
-      "updates_count": 0,
-      "updated_at": "2026-12-30T08:18:02.884985+00:00"
-    },
-    "src/components/admin/AdminDashboardClient.tsx": {
-      "sha256": "4d272b5c52bdc579b738557e7f542efb2fd0f8e67a25c00a7fe0a3efa2d7bf40",
-      "last_drive_id": "1pWFUC6Iob6GJdiytJmgvPUFZQvVFyf9q",
-      "last_drive_link": "https://drive.google.com/file/d/1pWFUC6Iob6GJdiytJmgvPUFZQvVFyf9q/view?usp=sharing",
+      "sha256": "ef39c9310dac5d3ca55c1bb6aa1714e0449eaeaebdb3ed407f1456a87f58dce0",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
       "action": "updated",
       "updates_count": 1,
-      "updated_at": "2026-12-31T18:23:49.941309+00:00"
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
+    },
+    "src/components/admin/AdminDashboardClient.tsx": {
+      "sha256": "e24e8ea4c868522ed860b55881df12fb411eabb75731ce708d8d499f608cc53a",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 2,
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
     },
     "src/components/admin/AdminFeatureFlagsClient.tsx": {
       "sha256": "87e51236e2c5d1924f5c858a0145036a16727fe6f1a8dbb650ef2612a9e44a07",
@@ -1444,36 +1445,36 @@
       "updated_at": "2026-12-30T08:18:02.884985+00:00"
     },
     "src/components/admin/AdminOAuthClient.tsx": {
-      "sha256": "92a2879d486bb9c69f1071e3bb0e44638c6ef79b7614d056f97ec2e494adce20",
-      "last_drive_id": "1VIOnbn5_EZ9ygUgGD3MizDUJ9DiVj5Nh",
-      "last_drive_link": "https://drive.google.com/file/d/1VIOnbn5_EZ9ygUgGD3MizDUJ9DiVj5Nh/view?usp=sharing",
-      "action": "created",
-      "updates_count": 0,
-      "updated_at": "2026-12-30T08:18:02.884985+00:00"
+      "sha256": "767f907c069006b2fb6d82b0ffd4c018872980101177c6e650eeab6f380a203d",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 1,
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
     },
     "src/components/admin/AdminPlansClient.tsx": {
-      "sha256": "ffeb5fb8d963db66c2dfbfe84787ca98a780c9f7bb5cacda037f33831d6bcc9b",
-      "last_drive_id": "1pWFUC6Iob6GJdiytJmgvPUFZQvVFyf9q",
-      "last_drive_link": "https://drive.google.com/file/d/1pWFUC6Iob6GJdiytJmgvPUFZQvVFyf9q/view?usp=sharing",
+      "sha256": "6bd0f17dd8626e912d4d5cb5d704f1a2ee5050b4503610b2500edc86204b37ad",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
       "action": "updated",
-      "updates_count": 1,
-      "updated_at": "2026-12-31T18:23:49.941309+00:00"
+      "updates_count": 2,
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
     },
     "src/components/admin/AdminProvider.tsx": {
-      "sha256": "5394e34145087664177f47a7d1ca0cca51ba92d7b0610b75080683961cb1dd80",
-      "last_drive_id": "1wUKNpoDip48jx4-plJ2azwo5wROMg35S",
-      "last_drive_link": "https://drive.google.com/file/d/1wUKNpoDip48jx4-plJ2azwo5wROMg35S/view?usp=sharing",
+      "sha256": "179d66fc2b2b744db1dbe8c88cc8b66e3dccc49a37b0d2642201436d18bdef2f",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
       "action": "updated",
-      "updates_count": 1,
-      "updated_at": "2026-12-31T19:12:03.243536+00:00"
+      "updates_count": 2,
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
     },
     "src/components/admin/AdminQuotasClient.tsx": {
-      "sha256": "3a991ce1805aa546417cf5ef6fbbff5064645febca5624a7e24cddd6a0a9e946",
-      "last_drive_id": "1VIOnbn5_EZ9ygUgGD3MizDUJ9DiVj5Nh",
-      "last_drive_link": "https://drive.google.com/file/d/1VIOnbn5_EZ9ygUgGD3MizDUJ9DiVj5Nh/view?usp=sharing",
-      "action": "created",
-      "updates_count": 0,
-      "updated_at": "2026-12-30T08:18:02.884985+00:00"
+      "sha256": "bc5ac084663247fb478b155e60d338701f50b15b8b711d2ebeb99a506e46c4ef",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 1,
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
     },
     "src/components/admin/AdminRolesClient.tsx": {
       "sha256": "01cf1525565741341dac563b9da6c579302456e2b9f8f99148644f90a92c92ea",
@@ -1484,20 +1485,20 @@
       "updated_at": "2026-12-30T08:18:02.884985+00:00"
     },
     "src/components/admin/AdminSecurityClient.tsx": {
-      "sha256": "8ce69fbdc3060c41115f6a2fd87175ef859810597cd9e15d0751a8940dc10656",
-      "last_drive_id": "165RiWo8sva8PzM0fn2zy2fl5Gbw8C8UW",
-      "last_drive_link": "https://drive.google.com/file/d/165RiWo8sva8PzM0fn2zy2fl5Gbw8C8UW/view?usp=sharing",
-      "action": "updated",
-      "updates_count": 1,
-      "updated_at": "2026-12-30T11:30:05.937438+00:00"
-    },
-    "src/components/admin/AdminShell.tsx": {
-      "sha256": "45a02c306db1a3cc6075962f4a0c3c47d24f98d3a9f8b93111b69039692b4eb8",
-      "last_drive_id": "1wUKNpoDip48jx4-plJ2azwo5wROMg35S",
-      "last_drive_link": "https://drive.google.com/file/d/1wUKNpoDip48jx4-plJ2azwo5wROMg35S/view?usp=sharing",
+      "sha256": "f317b861d75a06f778ada549d9669013ca0a63c022f0d7f3a73ff9c0991cca9f",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
       "action": "updated",
       "updates_count": 2,
-      "updated_at": "2026-12-31T19:12:03.243536+00:00"
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
+    },
+    "src/components/admin/AdminShell.tsx": {
+      "sha256": "f58a634ced966a6c2302b41c1274528ab9deb9c76fbe85c4a1b6a31aef4e88c4",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 3,
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
     },
     "src/components/admin/AdminTemplatesCmsClient.tsx": {
       "sha256": "7479b38f515595daadf0f4b982cb39dbca75e4172331e76b5512a9eec99ccb9e",
@@ -1508,52 +1509,52 @@
       "updated_at": "2026-12-30T08:18:02.884985+00:00"
     },
     "src/components/admin/AdminTicketsClient.tsx": {
-      "sha256": "7a6696cfe03f5904b1fdbb0c99aff400f76fc58586c357fc4fabab737947bf9f",
-      "last_drive_id": "1VIOnbn5_EZ9ygUgGD3MizDUJ9DiVj5Nh",
-      "last_drive_link": "https://drive.google.com/file/d/1VIOnbn5_EZ9ygUgGD3MizDUJ9DiVj5Nh/view?usp=sharing",
-      "action": "created",
-      "updates_count": 0,
-      "updated_at": "2026-12-30T08:18:02.884985+00:00"
-    },
-    "src/components/admin/AdminTransactionsClient.tsx": {
-      "sha256": "644ebf1d528d1da09ace09ee4fad1971e6838553033900c1e42997eaf083c8bf",
-      "last_drive_id": "1VIOnbn5_EZ9ygUgGD3MizDUJ9DiVj5Nh",
-      "last_drive_link": "https://drive.google.com/file/d/1VIOnbn5_EZ9ygUgGD3MizDUJ9DiVj5Nh/view?usp=sharing",
-      "action": "created",
-      "updates_count": 0,
-      "updated_at": "2026-12-30T08:18:02.884985+00:00"
-    },
-    "src/components/admin/AdminWorkspacesClient.tsx": {
-      "sha256": "fad41c34900a4ce614a60a3b3dd6f1e059b50c8ceac70522a72f0d0999b69d6b",
-      "last_drive_id": "1VIOnbn5_EZ9ygUgGD3MizDUJ9DiVj5Nh",
-      "last_drive_link": "https://drive.google.com/file/d/1VIOnbn5_EZ9ygUgGD3MizDUJ9DiVj5Nh/view?usp=sharing",
-      "action": "created",
-      "updates_count": 0,
-      "updated_at": "2026-12-30T08:18:02.884985+00:00"
-    },
-    "src/lib/admin-mask.ts": {
-      "sha256": "c72df49cb84db69fe35d04d67e02b9cd3488f9a7c2dc8208ebed5319f36f9784",
-      "last_drive_id": "1VIOnbn5_EZ9ygUgGD3MizDUJ9DiVj5Nh",
-      "last_drive_link": "https://drive.google.com/file/d/1VIOnbn5_EZ9ygUgGD3MizDUJ9DiVj5Nh/view?usp=sharing",
-      "action": "created",
-      "updates_count": 0,
-      "updated_at": "2026-12-30T08:18:02.884985+00:00"
-    },
-    "src/lib/admin-seed.ts": {
-      "sha256": "f5582a540cc298a72ebbb3320a864bafbb423b293b1725cf3486c3bd6b0a3ad0",
-      "last_drive_id": "1WzJTwQrUyibUsbEWbjStVMxn8u5H7uKW",
-      "last_drive_link": "https://drive.google.com/file/d/1WzJTwQrUyibUsbEWbjStVMxn8u5H7uKW/view?usp=sharing",
+      "sha256": "e60ef12bd43a58634082e7ca32e03a5934c6588b38569ebdb40e21f03fc58638",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
       "action": "updated",
       "updates_count": 1,
-      "updated_at": "2026-12-30T08:28:58.116945+00:00"
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
+    },
+    "src/components/admin/AdminTransactionsClient.tsx": {
+      "sha256": "2f71aef4ca5ede8ee98e77c8fc116832f5bdb81f6dc5c3a9cbf1d82dd329b5e4",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 1,
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
+    },
+    "src/components/admin/AdminWorkspacesClient.tsx": {
+      "sha256": "f1555b3b3406ec6f3efd70e6cf337387879fd8e373008db6158078aa75a46d0e",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 1,
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
+    },
+    "src/lib/admin-mask.ts": {
+      "sha256": "1672cc5303a6f51849e2e380a905a241dfdef7250d68d6b321997d792f0c56fa",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 1,
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
+    },
+    "src/lib/admin-seed.ts": {
+      "sha256": "951013278212fe5b926c70ece0d65e7f9796ad2a49ed10c71375c6e573d74637",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 2,
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
     },
     "src/lib/admin-types.ts": {
-      "sha256": "9379e7394ff42f250ab2ef1c944ca2a6fc67cd4f4094fd79d4a9c25269cdb285",
-      "last_drive_id": "1VIOnbn5_EZ9ygUgGD3MizDUJ9DiVj5Nh",
-      "last_drive_link": "https://drive.google.com/file/d/1VIOnbn5_EZ9ygUgGD3MizDUJ9DiVj5Nh/view?usp=sharing",
-      "action": "created",
-      "updates_count": 0,
-      "updated_at": "2026-12-30T08:18:02.884985+00:00"
+      "sha256": "03038b16cc7fef949056277b8f84d2d14a7257d7cb7dc11e46538b558c64ba2d",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 1,
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
     },
     "src/lib/monthly-usage.ts": {
       "sha256": "f68bf264670c73d60c31ffcffa9c5b87fd8f351664bdf87c3b702898255a6bd8",
@@ -1620,84 +1621,284 @@
       "updated_at": "2026-12-31T00:58:30.026714+00:00"
     },
     "src/app/api/admin/overview/route.ts": {
-      "sha256": "2d36c89e8f9812c42fbffd6a35cd30335ce1ef04f7890335450aafaa9e16c29f",
-      "last_drive_id": "1pWFUC6Iob6GJdiytJmgvPUFZQvVFyf9q",
-      "last_drive_link": "https://drive.google.com/file/d/1pWFUC6Iob6GJdiytJmgvPUFZQvVFyf9q/view?usp=sharing",
+      "sha256": "5263285f6aed1cccdfb050b4dc41b3cb7f02cd9cc3b5858c9d7c8f3a61893f3e",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
       "action": "updated",
-      "updates_count": 1,
-      "updated_at": "2026-12-31T18:23:49.941309+00:00"
+      "updates_count": 2,
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
     },
     "src/app/api/admin/plans/route.ts": {
-      "sha256": "41507f6a717e3bc2a27a9cb55b3257c671428732ff1f5a79afef005556f971a3",
-      "last_drive_id": "1pWFUC6Iob6GJdiytJmgvPUFZQvVFyf9q",
-      "last_drive_link": "https://drive.google.com/file/d/1pWFUC6Iob6GJdiytJmgvPUFZQvVFyf9q/view?usp=sharing",
-      "action": "created",
-      "updates_count": 0,
-      "updated_at": "2026-12-31T18:23:49.941309+00:00"
+      "sha256": "10f020a1249aa880795e2dd9431a75f1e69b4dd12256cb1a5575166cc227e812",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 1,
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
     },
     "src/app/api/admin/audit/route.ts": {
-      "sha256": "7619a33ca8882d7a8c8682ee667aa30d661af46272601b26ad19484ac9732d76",
-      "last_drive_id": "1pWFUC6Iob6GJdiytJmgvPUFZQvVFyf9q",
-      "last_drive_link": "https://drive.google.com/file/d/1pWFUC6Iob6GJdiytJmgvPUFZQvVFyf9q/view?usp=sharing",
-      "action": "created",
-      "updates_count": 0,
-      "updated_at": "2026-12-31T18:23:49.941309+00:00"
+      "sha256": "a74745458adffb3358356cb7aa23291bf7e848fa2f64569b1c4544e612f547aa",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 1,
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
     },
     "src/app/(app)/admin/error.tsx": {
-      "sha256": "3e9656cd02120b0c59bfed5c12a4e9aae091813e2d586d8c4dca1be45bb5b3a8",
-      "last_drive_id": "1pWFUC6Iob6GJdiytJmgvPUFZQvVFyf9q",
-      "last_drive_link": "https://drive.google.com/file/d/1pWFUC6Iob6GJdiytJmgvPUFZQvVFyf9q/view?usp=sharing",
+      "sha256": "1fdb4746eed3865d5c2590c3754c5e44c26b6d2cf060f93d418e5e55773d71b3",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
       "action": "updated",
-      "updates_count": 1,
-      "updated_at": "2026-12-31T18:23:49.941309+00:00"
+      "updates_count": 2,
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
     },
     "src/app/(app)/admin/audit/page.tsx": {
-      "sha256": "b5541be4ebe9b543084e25f0b2cfa33a9f6e58560ba51c3cce7d44841b1c450e",
-      "last_drive_id": "1pWFUC6Iob6GJdiytJmgvPUFZQvVFyf9q",
-      "last_drive_link": "https://drive.google.com/file/d/1pWFUC6Iob6GJdiytJmgvPUFZQvVFyf9q/view?usp=sharing",
-      "action": "created",
-      "updates_count": 0,
-      "updated_at": "2026-12-31T18:23:49.941309+00:00"
-    },
-    "src/components/admin/SystemHealthClient.tsx": {
-      "sha256": "53dbf7ab6449f29c035647bdd3a1db3eb7e2084ab4678b99bd3b8bd5181b46a1",
-      "last_drive_id": "1pWFUC6Iob6GJdiytJmgvPUFZQvVFyf9q",
-      "last_drive_link": "https://drive.google.com/file/d/1pWFUC6Iob6GJdiytJmgvPUFZQvVFyf9q/view?usp=sharing",
+      "sha256": "cf188c8c5da96d9cb900538a2bf0563ec37f0d4c3e50149fdd95302244aa3721",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
       "action": "updated",
       "updates_count": 1,
-      "updated_at": "2026-12-31T18:23:49.941309+00:00"
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
+    },
+    "src/components/admin/SystemHealthClient.tsx": {
+      "sha256": "1e82b1e32759b116b55ba1e216aa2d08887a51cc7a62cced450582593237997b",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 2,
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
     },
     "src/components/admin/AdminUsersClient.tsx": {
-      "sha256": "53a4fe420afdc6db88f3cdc0d7b5ef0a689698a637794cbdf2a74af63859c87e",
-      "last_drive_id": "1pWFUC6Iob6GJdiytJmgvPUFZQvVFyf9q",
-      "last_drive_link": "https://drive.google.com/file/d/1pWFUC6Iob6GJdiytJmgvPUFZQvVFyf9q/view?usp=sharing",
-      "action": "created",
-      "updates_count": 0,
-      "updated_at": "2026-12-31T18:23:49.941309+00:00"
+      "sha256": "e04c01fb54c501a6bf53cfaaaa32d7ef5d55aac672d4af819fde51d9bfc604f9",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 1,
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
     },
     "src/components/admin/AdminModulesClient.tsx": {
-      "sha256": "4ee904f70d73421d6aa1bf8f9b2ca4343dda8fe59299e80fdba1eba3b53edbe3",
-      "last_drive_id": "1pWFUC6Iob6GJdiytJmgvPUFZQvVFyf9q",
-      "last_drive_link": "https://drive.google.com/file/d/1pWFUC6Iob6GJdiytJmgvPUFZQvVFyf9q/view?usp=sharing",
-      "action": "created",
-      "updates_count": 0,
-      "updated_at": "2026-12-31T18:23:49.941309+00:00"
+      "sha256": "c105b7d9bd08e361b13f7cbd840f8192c8a67505f8d8579efa71538d47c75ef7",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 1,
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
     },
     "src/components/admin/AdminSettingsClient.tsx": {
-      "sha256": "8251cf80994dc060a18fecc3b22942bba55c45b7597189a352d57a0706d250b7",
-      "last_drive_id": "1pWFUC6Iob6GJdiytJmgvPUFZQvVFyf9q",
-      "last_drive_link": "https://drive.google.com/file/d/1pWFUC6Iob6GJdiytJmgvPUFZQvVFyf9q/view?usp=sharing",
-      "action": "created",
-      "updates_count": 0,
-      "updated_at": "2026-12-31T18:23:49.941309+00:00"
+      "sha256": "fbf2a01aa008495221647da154f6ac2ba08549da3ac9711dee15ebe7ad88b1be",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 1,
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
     },
     "src/components/admin/AdminAuditClient.tsx": {
-      "sha256": "e38ff6606a1cff050b012732e3ada652f374a8c6a14d61c1450a9a143af0a9a0",
-      "last_drive_id": "1pWFUC6Iob6GJdiytJmgvPUFZQvVFyf9q",
-      "last_drive_link": "https://drive.google.com/file/d/1pWFUC6Iob6GJdiytJmgvPUFZQvVFyf9q/view?usp=sharing",
+      "sha256": "d46f7dadb444ad372e2363db7714d798e60ca366421c26303c636d4b71947f7e",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 1,
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
+    },
+    "ADMIN_V9_SETUP.md": {
+      "sha256": "e68c10ccc1dcae7e13d509c430e691511e94d6e61e720d138b7c8aee4778e564",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
       "action": "created",
       "updates_count": 0,
-      "updated_at": "2026-12-31T18:23:49.941309+00:00"
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
+    },
+    "src/app/(app)/admin/flags/page.tsx": {
+      "sha256": "6377f4297377642f04783ea1b869af2194d6768f07ac3d2f71b5d38d4d0d1301",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
+    },
+    "src/app/(app)/admin/rbac/page.tsx": {
+      "sha256": "65b96ba494637a4e40e49785e302c0a261931812b7e004bef6452a43dd9b6af0",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
+    },
+    "src/app/(app)/admin/staff/page.tsx": {
+      "sha256": "65b96ba494637a4e40e49785e302c0a261931812b7e004bef6452a43dd9b6af0",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
+    },
+    "src/app/api/admin/app-requests/route.ts": {
+      "sha256": "957e780b8bdbde7e37317bc88ce890f3dec2ba5fef1e99ea53d4b530c5e8cfbd",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
+    },
+    "src/app/api/admin/broadcasts/route.ts": {
+      "sha256": "39e45382cdfa1b2fca84cc3aad526365e6715935e772ff8f6e7b7e0b88008104",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
+    },
+    "src/app/api/admin/cms/route.ts": {
+      "sha256": "5525c5b98fcd132fb3c7263c3c6b5df8c19f41ba4953e56b226d84cf7618f8dd",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
+    },
+    "src/app/api/admin/coupons/route.ts": {
+      "sha256": "8fd83e5d0d466ba951c7f5e36ffebee5a0114e5a7fddc274c8139412631b3ecf",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
+    },
+    "src/app/api/admin/flags/route.ts": {
+      "sha256": "74fe93fba9761af6723a2e4f938293387b56b00dbe0a80e66ae3370facb896cc",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
+    },
+    "src/app/api/admin/init-collections/route.ts": {
+      "sha256": "5a07a96107f26a2a966d138a6aba0fb8cdf9cd1252ca828ba518b2805a1eb6c9",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
+    },
+    "src/app/api/admin/oauth/route.ts": {
+      "sha256": "e1099b36096ff80e263d96a721763ef9d9c4694ed6c1c74e279f1c8b520fcbd4",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
+    },
+    "src/app/api/admin/quotas/route.ts": {
+      "sha256": "9db874c79267c1c078a99ef543b44298e7ccdc6cf29e7ab825dc605abdeb4e4b",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
+    },
+    "src/app/api/admin/security/route.ts": {
+      "sha256": "1c0b076d9037303eefbf1f7e71add50e75f3bfebd2a9e09cfe000c21044de8d3",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
+    },
+    "src/app/api/admin/staff/route.ts": {
+      "sha256": "488dd7dea65a4335d5a15ba8f6a2a8dba2c5e1c3287d837eacda3801d9d20f7a",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
+    },
+    "src/app/api/admin/templates/route.ts": {
+      "sha256": "0ee7935205c8297ad4cc983827a31ecded23ae458875d782f0a5fa06a21d96b3",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
+    },
+    "src/app/api/admin/tickets/route.ts": {
+      "sha256": "e8d1f1ce802cfd5088377c65cee5e5d197145393fe1cf7c27ef904ebdb33ce40",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
+    },
+    "src/app/api/admin/transactions/route.ts": {
+      "sha256": "4ee14de17003242f1e1ff40f1c5111932fb204eedda5f403403d2361b30a8c86",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
+    },
+    "src/app/api/admin/workspaces/route.ts": {
+      "sha256": "9febbd8c1ffcd145de8fff2af1ca84fd4157c35d8c371df94777ada5752f5f47",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
+    },
+    "src/components/admin/AdminFlagsClient.tsx": {
+      "sha256": "b5cd2d05a7b78c460b4dc1c448c7e75cfd33ef3523a4f9c2448290fd34deae50",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
+    },
+    "src/components/admin/AdminLogsClient.tsx": {
+      "sha256": "b7a07110d29407ea666f6e4bc3be83d4d17ba996c710f545ad9056d803406bc2",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
+    },
+    "src/components/admin/AdminStaffClient.tsx": {
+      "sha256": "729d29ec1a47d89611619399449dd62f64994986c2d89fb08355f7c85b628fe4",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
+    },
+    "src/components/admin/AdminTemplatesClient.tsx": {
+      "sha256": "4dcca2f38a71118b5cdf3af6e6247f3ffe89f94af02c0412ff5829fac73650f9",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
+    },
+    "src/components/admin/AdminUiHelpers.tsx": {
+      "sha256": "f52f05bbb35188d8f2aa231ee9cab3077f9202a9b329a71f0acc8572d243de70",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
+    },
+    "src/components/admin/AdminWorkflowsClient.tsx": {
+      "sha256": "2b67a6bf8abcbaf25deda5148a68b94e9e4180e95cea7e18289814efb5376246",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
+    },
+    "src/lib/admin-firestore.ts": {
+      "sha256": "03cb3fc2b676bd3af80741c89431b2f5be5d01297c82275df7103c03e7a5ab73",
+      "last_drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "last_drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2026-12-31T23:24:05.351289+00:00"
     }
   },
   "runs": [
@@ -2742,6 +2943,98 @@
       "updated": [
         "src/components/admin/AdminProvider.tsx",
         "src/components/admin/AdminShell.tsx"
+      ],
+      "skipped": [],
+      "failed": []
+    },
+    {
+      "timestamp": "2026-12-31T23:24:05.351289+00:00",
+      "drive_id": "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
+      "drive_link": "https://drive.google.com/file/d/1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u/view?usp=sharing",
+      "created": [
+        "ADMIN_V9_SETUP.md",
+        "src/app/(app)/admin/flags/page.tsx",
+        "src/app/(app)/admin/rbac/page.tsx",
+        "src/app/(app)/admin/staff/page.tsx",
+        "src/app/api/admin/app-requests/route.ts",
+        "src/app/api/admin/broadcasts/route.ts",
+        "src/app/api/admin/cms/route.ts",
+        "src/app/api/admin/coupons/route.ts",
+        "src/app/api/admin/flags/route.ts",
+        "src/app/api/admin/init-collections/route.ts",
+        "src/app/api/admin/oauth/route.ts",
+        "src/app/api/admin/quotas/route.ts",
+        "src/app/api/admin/security/route.ts",
+        "src/app/api/admin/staff/route.ts",
+        "src/app/api/admin/templates/route.ts",
+        "src/app/api/admin/tickets/route.ts",
+        "src/app/api/admin/transactions/route.ts",
+        "src/app/api/admin/workspaces/route.ts",
+        "src/components/admin/AdminFlagsClient.tsx",
+        "src/components/admin/AdminLogsClient.tsx",
+        "src/components/admin/AdminStaffClient.tsx",
+        "src/components/admin/AdminTemplatesClient.tsx",
+        "src/components/admin/AdminUiHelpers.tsx",
+        "src/components/admin/AdminWorkflowsClient.tsx",
+        "src/lib/admin-firestore.ts"
+      ],
+      "updated": [
+        "src/app/(app)/admin/app-requests/page.tsx",
+        "src/app/(app)/admin/audit/page.tsx",
+        "src/app/(app)/admin/broadcasts/page.tsx",
+        "src/app/(app)/admin/cms/page.tsx",
+        "src/app/(app)/admin/coupons/page.tsx",
+        "src/app/(app)/admin/error.tsx",
+        "src/app/(app)/admin/general/page.tsx",
+        "src/app/(app)/admin/health/page.tsx",
+        "src/app/(app)/admin/layout.tsx",
+        "src/app/(app)/admin/logs/page.tsx",
+        "src/app/(app)/admin/modules/page.tsx",
+        "src/app/(app)/admin/oauth/page.tsx",
+        "src/app/(app)/admin/page.tsx",
+        "src/app/(app)/admin/plans/page.tsx",
+        "src/app/(app)/admin/quotas/page.tsx",
+        "src/app/(app)/admin/security/page.tsx",
+        "src/app/(app)/admin/settings/page.tsx",
+        "src/app/(app)/admin/templates/page.tsx",
+        "src/app/(app)/admin/tickets/page.tsx",
+        "src/app/(app)/admin/transactions/page.tsx",
+        "src/app/(app)/admin/users/page.tsx",
+        "src/app/(app)/admin/workflows/page.tsx",
+        "src/app/(app)/admin/workspaces/page.tsx",
+        "src/app/api/admin/audit-logs/route.ts",
+        "src/app/api/admin/audit/route.ts",
+        "src/app/api/admin/health/route.ts",
+        "src/app/api/admin/logs/route.ts",
+        "src/app/api/admin/modules/import/route.ts",
+        "src/app/api/admin/modules/route.ts",
+        "src/app/api/admin/overview/route.ts",
+        "src/app/api/admin/plans/route.ts",
+        "src/app/api/admin/settings/route.ts",
+        "src/app/api/admin/users/route.ts",
+        "src/app/api/admin/workflows/route.ts",
+        "src/components/admin/AdminAppRequestsClient.tsx",
+        "src/components/admin/AdminAuditClient.tsx",
+        "src/components/admin/AdminBroadcastsClient.tsx",
+        "src/components/admin/AdminCmsClient.tsx",
+        "src/components/admin/AdminCouponsClient.tsx",
+        "src/components/admin/AdminDashboardClient.tsx",
+        "src/components/admin/AdminModulesClient.tsx",
+        "src/components/admin/AdminOAuthClient.tsx",
+        "src/components/admin/AdminPlansClient.tsx",
+        "src/components/admin/AdminProvider.tsx",
+        "src/components/admin/AdminQuotasClient.tsx",
+        "src/components/admin/AdminSecurityClient.tsx",
+        "src/components/admin/AdminSettingsClient.tsx",
+        "src/components/admin/AdminShell.tsx",
+        "src/components/admin/AdminTicketsClient.tsx",
+        "src/components/admin/AdminTransactionsClient.tsx",
+        "src/components/admin/AdminUsersClient.tsx",
+        "src/components/admin/AdminWorkspacesClient.tsx",
+        "src/components/admin/SystemHealthClient.tsx",
+        "src/lib/admin-mask.ts",
+        "src/lib/admin-seed.ts",
+        "src/lib/admin-types.ts"
       ],
       "skipped": [],
       "failed": []
