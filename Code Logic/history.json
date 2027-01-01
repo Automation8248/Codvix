@@ -18,7 +18,8 @@
     "1pWFUC6Iob6GJdiytJmgvPUFZQvVFyf9q",
     "1wUKNpoDip48jx4-plJ2azwo5wROMg35S",
     "1EAAQSrkW8KmAIVetO4TI2PGfLIvWo66u",
-    "1CwcswZ7_YdtWcZZe6KZd2fdtZRiXDb5u"
+    "1CwcswZ7_YdtWcZZe6KZd2fdtZRiXDb5u",
+    "1f4mul84o9Skuliu_9HZCipaPMjsE3sdP"
   ],
   "files": {
     ".dev.vars.example": {
@@ -406,12 +407,12 @@
       "updated_at": "2026-12-28T00:44:55.974881+00:00"
     },
     "src/lib/types.ts": {
-      "sha256": "ef9043fe93f38d7c7af7a73401baeb04983b9c06efc0874daf60d4ecf031c494",
-      "last_drive_id": "1VIOnbn5_EZ9ygUgGD3MizDUJ9DiVj5Nh",
-      "last_drive_link": "https://drive.google.com/file/d/1VIOnbn5_EZ9ygUgGD3MizDUJ9DiVj5Nh/view?usp=sharing",
+      "sha256": "0453e605c4530efd081cf11d2b540f720f3394f2dda2889952bd8343cca38fad",
+      "last_drive_id": "1f4mul84o9Skuliu_9HZCipaPMjsE3sdP",
+      "last_drive_link": "https://drive.google.com/file/d/1f4mul84o9Skuliu_9HZCipaPMjsE3sdP/view?usp=sharing",
       "action": "updated",
-      "updates_count": 7,
-      "updated_at": "2026-12-30T08:18:02.884985+00:00"
+      "updates_count": 8,
+      "updated_at": "2027-01-01T08:30:04.247736+00:00"
     },
     "src/lib/url-guard.ts": {
       "sha256": "ff9ca18581d903eb13aa7ea4c57af44cb486d36a48772258704a911a4dd2d416",
@@ -982,20 +983,20 @@
       "updated_at": "2026-12-30T06:28:50.000611+00:00"
     },
     "src/app/(app)/scenarios/[id]/edit/page.tsx": {
-      "sha256": "bfc491e463f0e220149ae916646f67549318cf8c6cee039c2debf7e27e1141d7",
-      "last_drive_id": "1j8HFtjI2UVA9eeUGUTBwYKbllC0EFZiI",
-      "last_drive_link": "https://drive.google.com/file/d/1j8HFtjI2UVA9eeUGUTBwYKbllC0EFZiI/view?usp=sharing",
+      "sha256": "8848356bd4cb7b80e9bdb76f9d54627794805bbac821af9a3f77791b0e877df1",
+      "last_drive_id": "1f4mul84o9Skuliu_9HZCipaPMjsE3sdP",
+      "last_drive_link": "https://drive.google.com/file/d/1f4mul84o9Skuliu_9HZCipaPMjsE3sdP/view?usp=sharing",
       "action": "updated",
-      "updates_count": 1,
-      "updated_at": "2026-12-30T09:18:53.976122+00:00"
+      "updates_count": 2,
+      "updated_at": "2027-01-01T08:30:04.247736+00:00"
     },
     "src/app/(app)/scenarios/page.tsx": {
-      "sha256": "adb9658f24303f4ca0cc6d2714c2818a071404de9bf373df9f170fe735b564d7",
-      "last_drive_id": "10PWkgD1q4ESnYtg8X80TLaNjooaRw874",
-      "last_drive_link": "https://drive.google.com/file/d/10PWkgD1q4ESnYtg8X80TLaNjooaRw874/view?usp=sharing",
-      "action": "created",
-      "updates_count": 0,
-      "updated_at": "2026-12-30T06:28:50.000611+00:00"
+      "sha256": "864a350947824a1de44d277c4f379efb89c41542dbc170dacebe0ffb285ca879",
+      "last_drive_id": "1f4mul84o9Skuliu_9HZCipaPMjsE3sdP",
+      "last_drive_link": "https://drive.google.com/file/d/1f4mul84o9Skuliu_9HZCipaPMjsE3sdP/view?usp=sharing",
+      "action": "updated",
+      "updates_count": 1,
+      "updated_at": "2027-01-01T08:30:04.247736+00:00"
     },
     "src/app/(app)/team/page.tsx": {
       "sha256": "4ce636263a5762d3c603bf5c831c426fe6d076019160c6f9acdd3c48e2f3f701",
@@ -1900,6 +1901,150 @@
       "action": "created",
       "updates_count": 0,
       "updated_at": "2026-12-31T23:24:05.351289+00:00"
+    },
+    "SCENARIOS_SETUP.md": {
+      "sha256": "a992bab66bcb66ad8832aac9e9ba6463b2dd0280aa33a04250a470f1111c648c",
+      "last_drive_id": "1f4mul84o9Skuliu_9HZCipaPMjsE3sdP",
+      "last_drive_link": "https://drive.google.com/file/d/1f4mul84o9Skuliu_9HZCipaPMjsE3sdP/view?usp=sharing",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2027-01-01T08:30:04.247736+00:00"
+    },
+    "src/app/(app)/scenarios/new/page.tsx": {
+      "sha256": "b51271ddb3cb1a66e345827d6f6cd4cfa944d1be7896d80589856104fc28d9e4",
+      "last_drive_id": "1f4mul84o9Skuliu_9HZCipaPMjsE3sdP",
+      "last_drive_link": "https://drive.google.com/file/d/1f4mul84o9Skuliu_9HZCipaPMjsE3sdP/view?usp=sharing",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2027-01-01T08:30:04.247736+00:00"
+    },
+    "src/components/scenarios/CanvasMinimap.tsx": {
+      "sha256": "153c2e627cc9712cf296d3c00bfa839ffbae4ac76d9de4adc4f894bc53287de9",
+      "last_drive_id": "1f4mul84o9Skuliu_9HZCipaPMjsE3sdP",
+      "last_drive_link": "https://drive.google.com/file/d/1f4mul84o9Skuliu_9HZCipaPMjsE3sdP/view?usp=sharing",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2027-01-01T08:30:04.247736+00:00"
+    },
+    "src/components/scenarios/ExecutionOutputPanel.tsx": {
+      "sha256": "f289ef1a36d24d09dc16d1984fc167aae411c120f7654931599d0761df358a95",
+      "last_drive_id": "1f4mul84o9Skuliu_9HZCipaPMjsE3sdP",
+      "last_drive_link": "https://drive.google.com/file/d/1f4mul84o9Skuliu_9HZCipaPMjsE3sdP/view?usp=sharing",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2027-01-01T08:30:04.247736+00:00"
+    },
+    "src/components/scenarios/FilterPopover.tsx": {
+      "sha256": "a4166b323799b0a0a2d47dca07cdb9abd2a6f20ebc4e8d669f9796549e80876b",
+      "last_drive_id": "1f4mul84o9Skuliu_9HZCipaPMjsE3sdP",
+      "last_drive_link": "https://drive.google.com/file/d/1f4mul84o9Skuliu_9HZCipaPMjsE3sdP/view?usp=sharing",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2027-01-01T08:30:04.247736+00:00"
+    },
+    "src/components/scenarios/ModulePickerModal.tsx": {
+      "sha256": "9daa6908181c7b79ff76200e3e880728fd9f40fcb0a57724291472f819a4052c",
+      "last_drive_id": "1f4mul84o9Skuliu_9HZCipaPMjsE3sdP",
+      "last_drive_link": "https://drive.google.com/file/d/1f4mul84o9Skuliu_9HZCipaPMjsE3sdP/view?usp=sharing",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2027-01-01T08:30:04.247736+00:00"
+    },
+    "src/components/scenarios/NodeConfigDrawer.tsx": {
+      "sha256": "9cf9d1227bb1a474463473c760e88949039ade6753b1fb3e5e830476a4b5eeab",
+      "last_drive_id": "1f4mul84o9Skuliu_9HZCipaPMjsE3sdP",
+      "last_drive_link": "https://drive.google.com/file/d/1f4mul84o9Skuliu_9HZCipaPMjsE3sdP/view?usp=sharing",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2027-01-01T08:30:04.247736+00:00"
+    },
+    "src/components/scenarios/ScenarioEditorClient.tsx": {
+      "sha256": "8a0d37ff2ef6ad4a5571b7a8dbc37201631ca91346c9a7829284668f84c0012e",
+      "last_drive_id": "1f4mul84o9Skuliu_9HZCipaPMjsE3sdP",
+      "last_drive_link": "https://drive.google.com/file/d/1f4mul84o9Skuliu_9HZCipaPMjsE3sdP/view?usp=sharing",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2027-01-01T08:30:04.247736+00:00"
+    },
+    "src/components/scenarios/ScenarioNode.tsx": {
+      "sha256": "471663a4495f869184c7bddbbf5205f82a7b55cf6d523c728e2a75b940ff343e",
+      "last_drive_id": "1f4mul84o9Skuliu_9HZCipaPMjsE3sdP",
+      "last_drive_link": "https://drive.google.com/file/d/1f4mul84o9Skuliu_9HZCipaPMjsE3sdP/view?usp=sharing",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2027-01-01T08:30:04.247736+00:00"
+    },
+    "src/components/scenarios/ScenarioSettingsModal.tsx": {
+      "sha256": "0e6fa219464286f5091d5b77b05e60adb4ee954161af02dc591e7e6f214091fe",
+      "last_drive_id": "1f4mul84o9Skuliu_9HZCipaPMjsE3sdP",
+      "last_drive_link": "https://drive.google.com/file/d/1f4mul84o9Skuliu_9HZCipaPMjsE3sdP/view?usp=sharing",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2027-01-01T08:30:04.247736+00:00"
+    },
+    "src/components/scenarios/ScenarioToast.tsx": {
+      "sha256": "f0729f3d0b290c5690d8fba6a22cc7c2b96342ad0266f8b7d4d4c70fdb2f7fc1",
+      "last_drive_id": "1f4mul84o9Skuliu_9HZCipaPMjsE3sdP",
+      "last_drive_link": "https://drive.google.com/file/d/1f4mul84o9Skuliu_9HZCipaPMjsE3sdP/view?usp=sharing",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2027-01-01T08:30:04.247736+00:00"
+    },
+    "src/components/scenarios/ScenariosListClient.tsx": {
+      "sha256": "2af26c2e67b817ba1c0266361bcdee7d715628137d4b1b840fdb0370417ccbe6",
+      "last_drive_id": "1f4mul84o9Skuliu_9HZCipaPMjsE3sdP",
+      "last_drive_link": "https://drive.google.com/file/d/1f4mul84o9Skuliu_9HZCipaPMjsE3sdP/view?usp=sharing",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2027-01-01T08:30:04.247736+00:00"
+    },
+    "src/components/scenarios/WorkflowBuilder.tsx": {
+      "sha256": "ad2219adf9f4c783de088c4c2facc2c5e4caf3f4af5f95d3c517f96bcc1ef711",
+      "last_drive_id": "1f4mul84o9Skuliu_9HZCipaPMjsE3sdP",
+      "last_drive_link": "https://drive.google.com/file/d/1f4mul84o9Skuliu_9HZCipaPMjsE3sdP/view?usp=sharing",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2027-01-01T08:30:04.247736+00:00"
+    },
+    "src/components/ui/CustomSelect.tsx": {
+      "sha256": "2ad945f72d493085364cc541908a6a0e3c07ff7543ead4523ccb11c7cf2fbb66",
+      "last_drive_id": "1f4mul84o9Skuliu_9HZCipaPMjsE3sdP",
+      "last_drive_link": "https://drive.google.com/file/d/1f4mul84o9Skuliu_9HZCipaPMjsE3sdP/view?usp=sharing",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2027-01-01T08:30:04.247736+00:00"
+    },
+    "src/lib/scenarios/catalog.ts": {
+      "sha256": "83b7bcb37753f7f73d7eea3a544a62ee7d8c3d0c6f41010f50e335ab40ba5999",
+      "last_drive_id": "1f4mul84o9Skuliu_9HZCipaPMjsE3sdP",
+      "last_drive_link": "https://drive.google.com/file/d/1f4mul84o9Skuliu_9HZCipaPMjsE3sdP/view?usp=sharing",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2027-01-01T08:30:04.247736+00:00"
+    },
+    "src/lib/scenarios/firestore.ts": {
+      "sha256": "8b33d0ed85abb5562e945032be6a2a95d20c81173b948b5f20459d2941e54a2c",
+      "last_drive_id": "1f4mul84o9Skuliu_9HZCipaPMjsE3sdP",
+      "last_drive_link": "https://drive.google.com/file/d/1f4mul84o9Skuliu_9HZCipaPMjsE3sdP/view?usp=sharing",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2027-01-01T08:30:04.247736+00:00"
+    },
+    "src/lib/scenarios/layout.ts": {
+      "sha256": "fb0de9871b62a96cf1da07f05c108f5ca2056ac9194405f07a718a779d55ff2d",
+      "last_drive_id": "1f4mul84o9Skuliu_9HZCipaPMjsE3sdP",
+      "last_drive_link": "https://drive.google.com/file/d/1f4mul84o9Skuliu_9HZCipaPMjsE3sdP/view?usp=sharing",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2027-01-01T08:30:04.247736+00:00"
+    },
+    "src/lib/scenarios/runner.ts": {
+      "sha256": "83022d09a82ad8c22e427725f69741d1c6d75997ebcc6d77debcec3726940159",
+      "last_drive_id": "1f4mul84o9Skuliu_9HZCipaPMjsE3sdP",
+      "last_drive_link": "https://drive.google.com/file/d/1f4mul84o9Skuliu_9HZCipaPMjsE3sdP/view?usp=sharing",
+      "action": "created",
+      "updates_count": 0,
+      "updated_at": "2027-01-01T08:30:04.247736+00:00"
     }
   },
   "runs": [
@@ -3048,6 +3193,38 @@
       "updated": [
         "src/app/api/webhook/[id]/route.ts",
         "src/app/api/workflows/[id]/route.ts"
+      ],
+      "skipped": [],
+      "failed": []
+    },
+    {
+      "timestamp": "2027-01-01T08:30:04.247736+00:00",
+      "drive_id": "1f4mul84o9Skuliu_9HZCipaPMjsE3sdP",
+      "drive_link": "https://drive.google.com/file/d/1f4mul84o9Skuliu_9HZCipaPMjsE3sdP/view?usp=sharing",
+      "created": [
+        "SCENARIOS_SETUP.md",
+        "src/app/(app)/scenarios/new/page.tsx",
+        "src/components/scenarios/CanvasMinimap.tsx",
+        "src/components/scenarios/ExecutionOutputPanel.tsx",
+        "src/components/scenarios/FilterPopover.tsx",
+        "src/components/scenarios/ModulePickerModal.tsx",
+        "src/components/scenarios/NodeConfigDrawer.tsx",
+        "src/components/scenarios/ScenarioEditorClient.tsx",
+        "src/components/scenarios/ScenarioNode.tsx",
+        "src/components/scenarios/ScenarioSettingsModal.tsx",
+        "src/components/scenarios/ScenarioToast.tsx",
+        "src/components/scenarios/ScenariosListClient.tsx",
+        "src/components/scenarios/WorkflowBuilder.tsx",
+        "src/components/ui/CustomSelect.tsx",
+        "src/lib/scenarios/catalog.ts",
+        "src/lib/scenarios/firestore.ts",
+        "src/lib/scenarios/layout.ts",
+        "src/lib/scenarios/runner.ts"
+      ],
+      "updated": [
+        "src/app/(app)/scenarios/[id]/edit/page.tsx",
+        "src/app/(app)/scenarios/page.tsx",
+        "src/lib/types.ts"
       ],
       "skipped": [],
       "failed": []
